@@ -1,7 +1,7 @@
 Het adapter pattern is op twee manieren te implementeren. Deze worden allebei getest en feedback voor de manier die het
 meeste scoort, wordt dat geretourneerd.
 
-**Object adapter**
+# Object adapter
 
 ![src/class/patterns/adapter.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml)
 
@@ -16,7 +16,8 @@ Adapter node:
             - De methode niet een instantie van de adaptée teruggeeft;(1p)
             - De methode wordt geïmplementeerd of overschreven (1p)
 
-**Class adapter**
+# Class adapter
+
 ![src/class/patterns/adapter.puml&idx=1](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml&idx=1)
 
 Adapter node:

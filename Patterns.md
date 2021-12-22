@@ -1,5 +1,5 @@
 * [Patterns](https://github.com/super-idesign/designpatternrecognizer/wiki/Patterns)
-    * [Adapter](https://github.com/super-idesign/designpatternrecognizer/wiki/Patterns_Adapter)
+    * [Adapter](https://github.com/super-idesign/designpatternrecognizer/wiki/Patterns: Adapter)
     * [Decorator](https://github.com/super-idesign/designpatternrecognizer/wiki/Patterns_Decorator)
     * [Factory Method](https://github.com/super-idesign/designpatternrecognizer/wiki/Patterns_Factory-Method)
     * [Observer](https://github.com/super-idesign/designpatternrecognizer/wiki/Patterns_Observer)

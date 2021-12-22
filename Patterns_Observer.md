@@ -4,7 +4,7 @@ met de hoogste score teruggestuurd.
 
 De implementatie van de observer is in beide gevallen hetzelfde dus worden hiervoor dezelfde checks gebruikt.
 
-**Observer checks**
+#Observer checks
 
 Observer node:
 
@@ -12,7 +12,7 @@ Observer node:
 - Check of de node door andere nodes gebruikt wordt (0,33p)
 - Check of de node door andere nodes geïmplementeerd worden (0,33p)
 
-**Met subject interface**
+## Met subject interface
 
 ![src/class/patterns/observer.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml)
 
@@ -27,7 +27,7 @@ Concrete subject node:
 - Check of de node een klasse is (0,33p)
 - Check of de node een lijst heeft van Observer nodes (0,33p)
 
-**Zonder subject interface**
+## Zonder subject interface
 
 ![src/class/patterns/observer.puml&idx=1](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml&idx=1)
 

@@ -1,0 +1,26 @@
+@startuml
+
+class Context {
+    - state : State
+    + request()
+}
+
+note bottom of Context : state.handle()
+
+interface State {
+    + handle()
+}
+
+class ConcreteStateA {
+    + handle()
+}
+
+class ConcreteStateB {
+    + handle()
+}
+
+Context o- State
+State <|.. ConcreteStateA
+State <|.. ConcreteStateB
+
+@enduml

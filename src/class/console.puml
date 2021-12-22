@@ -1,0 +1,15 @@
+@startuml
+!includesub core.puml!GLOBAL
+
+package ConsoleApp {
+    class Program {
+        + {static} Main(args: string[])
+        + {static} ShowHelp(options: OptionSet)
+        + {static} PrintResults(results: List<RecognitionResult>)
+    }
+}
+
+Program ..> RecognizerRunner : <<use>>
+Program ..> FileManager : <<use>>
+
+@enduml

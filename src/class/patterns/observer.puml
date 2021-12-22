@@ -1,0 +1,47 @@
+@startuml(id=WITH_INTERFACE)
+skinparam groupInheritance 2
+skinparam nodesep 60
+
+interface ISubject {
+    + Add(observer: IObserver)
+    + Remove(observer: IObserver)
+    + Notify()
+}
+
+interface IObserver {
+    + Update()
+}
+
+class Subject {
+    + Observers : List<IObserver>
+}
+
+class Observer
+
+ISubject o- "0..*" IObserver
+ISubject <|.. Subject
+IObserver <|.. Observer
+
+@enduml
+
+@startuml(id=WITHOUT_INTERFACE)
+skinparam groupInheritance 2
+skinparam nodesep 60
+
+interface IObserver {
+    + Update()
+}
+
+class Subject {
+    + Observers : List<IObserver>
+    + Add(observer: IObserver)
+    + Remove(observer: IObserver)
+    + Notify()
+}
+
+class Observer
+
+Subject o- "0..*" IObserver
+IObserver <|.. Observer
+
+@enduml

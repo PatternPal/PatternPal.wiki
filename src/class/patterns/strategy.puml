@@ -1,0 +1,30 @@
+@startuml
+skinparam groupInheritance 2
+
+class Context {
+    + operation()
+}
+
+interface Strategy {
+    + AlgorithmInterface()
+}
+
+class ConcreteStrategyA {
+    + AlgorithmInterface()
+}
+
+class ConcreteStrategyB {
+    + AlgorithmInterface()
+}
+
+class ConcreteStrategyC {
+    + AlgorithmInterface()
+}
+
+Context o-> Strategy
+
+Strategy <|.. ConcreteStrategyA
+Strategy <|.. ConcreteStrategyB
+Strategy <|.. ConcreteStrategyC
+
+@enduml

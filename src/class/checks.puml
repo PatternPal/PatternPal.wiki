@@ -1,0 +1,38 @@
+@startuml
+skinparam nodesep 70
+
+interface ICheck<T> {
+    Check(T element) : ICheckResult
+}
+
+class ElementCheck<T> {
+    - _feedback : IResourceMessage
+    - _score : float
+    - _predicate : Predicate<T>
+
+    + Check(T element) : ICheckResult
+}
+
+class GroupCheck<TParent, TChild> {
+    - _checks : List<ICheck<TChild>
+    - _resourcemessage : IResourceMessage
+    - _elements : Func<TParent, IEnumerable<TChild>>
+    + Type : GroupCheckType
+
+    + Check(TParent element) : ICheckResult
+}
+
+
+enum GroupCheckType {
+    Any
+    All
+    Median
+}
+
+ICheck ..|> ElementCheck
+ICheck ..|> GroupCheck
+GroupCheck "1" o- "0..*" ICheck
+
+GroupCheck ..> GroupCheckType : > <<use>>
+
+@enduml

@@ -1,0 +1,49 @@
+@startuml(id=OBJECT_ADAPTER)
+
+class Client
+
+interface "Client Interface" as in {
+    + Method(data)
+}
+
+class Adapter {
+    - adaptee : Service
+    + Method(data)
+}
+
+note bottom of Adapter : specialData = convertToServiceFormat(data);\nreturn adaptee.serviceMethod(specialData);
+
+class Service {
+    + ServiceMethod(specialData)
+}
+
+Client -> in
+in <|.. Adapter
+Adapter o-> Service
+
+@enduml
+
+@startuml(id=CLASS_ADAPTER)
+
+class Client
+
+class "Existing Class" as in {
+    + Method(data)
+}
+
+class Adapter {
+    - adaptee : Service
+    + Method(data)
+}
+
+note bottom of Adapter : specialData = convertToServiceFormat(data);\nreturn adaptee.serviceMethod(specialData);
+
+class Service {
+    + ServiceMethod(specialData)
+}
+
+Client -> in
+in <|-- Adapter
+Service <|-- Adapter
+
+@enduml

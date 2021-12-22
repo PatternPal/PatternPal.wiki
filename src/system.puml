@@ -1,0 +1,21 @@
+@startuml
+package "Front-end" {
+  [IDesign.CommonResources] as common
+  [IDesign.ConsoleApp] as console
+  [IDesign.Extension] as extension
+
+  common <.. console : <<use>>
+  common <.. extension : <<use>>
+}
+
+package "Back-end" {
+  [IDesign.Core] as core
+  [IDesign.Recognizers] as recognizer
+
+  core <.. recognizer : <<use>>
+}
+
+extension ..> core : <<use>>
+console ..> core : <<use>>
+
+@enduml

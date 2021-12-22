@@ -1,0 +1,12 @@
+@startuml
+
+class SyntaxTreeGenerator {
+    + Tree : SyntaxTree
+    + Root : CompilationUnitSyntax
+    + File : String
+    + EntityNodes : List<EntityNode>
+
+    + SyntaxTreeGenerator(content: String, source: String, entityNodes : Dictionary<String, EntityNode>)
+}
+
+@enduml

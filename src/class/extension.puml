@@ -1,0 +1,16 @@
+@startuml
+!includesub core.puml!GLOBAL
+
+package Extension {
+    class ExtensionWindowControl {
+        + ExtensionWindowControl()
+        - CreateViewModels() : List<IResultViewModel>
+        - SelectNodeInEditor(n: SyntaxNode, file: String)
+        - Analyse_Button(sender: Object, e: RoutedEventArgs)
+    }
+}
+
+ExtensionWindowControl ..> RecognizerRunner
+
+
+@enduml

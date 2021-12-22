@@ -1,0 +1,24 @@
+@startuml
+
+abstract class Creator {
+    # factoryMethod() : Product
+    + operation()
+}
+
+interface Product
+
+class Creator1 {
+    + factoryMethod() : Product
+}
+
+class Product1
+
+Creator .> Product : <<use>>
+
+Creator <|-- Creator1
+
+Product <|.. Product1
+
+Creator1 .> Product1 : <<creates>>
+
+@enduml

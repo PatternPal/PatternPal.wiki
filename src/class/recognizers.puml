@@ -1,0 +1,45 @@
+@startuml
+
+package Recognizers {
+    interface IRecognizer {
+        +Recognize() : IResult
+    }
+
+    class ConcreteRecognizer
+
+    interface ICheck {
+        Check() : ICheckResult
+    }
+
+    interface IResult {
+        GetResults() : List<ICheckResult>
+    }
+
+    class ElementCheck
+
+    class GroupCheck {
+        - checks : List<ICheck>
+    }
+
+    interface ICheckResult
+
+    ICheck <|-- ElementCheck
+    ICheck <|-- GroupCheck
+    ICheck "0..*" --o "1" GroupCheck
+
+    ICheck .> ICheckResult : > returns
+
+    IResult "1" -- "0..*" ICheckResult
+
+    IRecognizer .l> IResult : > returns
+
+    IRecognizer <|.. ConcreteRecognizer
+
+    ConcreteRecognizer "0..*" -> ICheck : > contains
+}
+
+package Core {}
+
+Core ..> Recognizers
+
+@enduml

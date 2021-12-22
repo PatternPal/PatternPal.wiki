@@ -1,0 +1,28 @@
+@startuml
+
+abstract class Component {
+    + {abstract} operation()
+}
+
+class ConcreteComponent {
+    + operation()
+}
+
+abstract class Decorator {
+    - component : Component
+
+    + {abstract} operation()
+}
+
+class ConcreteDecorator {
+    + operation()
+}
+
+Component <|-- ConcreteComponent
+Component <|-- Decorator
+
+Decorator <|-- ConcreteDecorator
+
+Decorator::component o-- Component
+
+@enduml

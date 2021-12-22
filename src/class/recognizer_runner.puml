@@ -1,0 +1,14 @@
+@startuml
+!includesub core.puml!GLOBAL
+
+package Core {
+    class DetermineRelations {
+        + DetermineRelations(entityNodes : Dictionary<String, EntityNode>)
+
+        + CreateEdgesOfEntityNodes()
+    }
+
+    RecognizerRunner ..> DetermineRelations : > <<use>>
+}
+
+@enduml

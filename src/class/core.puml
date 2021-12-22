@@ -1,0 +1,56 @@
+@startuml
+!startsub GLOBAL
+package Core {
+    class RecognizerRunner {
+        + {static} DesignPatterns : List<DesignPattern>
+        + {static} EntityNodes : Dictionary<String, EntityNode>
+        + {static} OnProgressUpdate : EventHandler<RecognizerProgress>
+
+        + {static} Run(patterns: List<DesignPattern>) : List<RecognitionResult>
+        + {static} CreateGraph(files: List<String>) : Dictionary<SyntaxTree, String>
+        - {static} ProgressUpdate(percentage: int, status: string)
+    }
+
+    class FileManager {
+        + GetAllCsFilesFromDirectory(directoryPath: String) : List<String>
+        + MakeStringFromFile(filePath: String) : String
+    }
+
+    RecognizerRunner .> FileManager : > <<use>>
+}
+!endsub
+
+skinparam nodesep 40
+
+package Core {
+    together {
+        class EntityNodes
+        class Relation
+    }
+    class SyntaxTreeGenerator
+    class DetermineRelations
+    class DesignPattern
+    class RecognitionResult
+    class RecognizerProgress
+
+    EntityNodes "1" - "0..1" Relation : < is
+    EntityNodes <.. SyntaxTreeGenerator : < <<creates>>
+    Relation <.. DetermineRelations : < <<creates>>
+
+    SyntaxTreeGenerator <.. RecognizerRunner : < <<creates>>
+    DetermineRelations <-- RecognizerRunner
+
+    RecognizerRunner ..> RecognizerProgress : > <<use>>
+'    FileManager -[hidden] RecognizerProgress
+
+    RecognitionResult "0..*" - "1" DesignPattern : < Has
+    DesignPattern <..u RecognizerRunner : < <<creates>>
+    RecognitionResult <..u RecognizerRunner : < <<creates>>
+
+}
+
+package Recognizer {}
+
+RecognizerRunner .l> Recognizer
+
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+
+class Client
+
+class Singleton {
+    - instance
+
+    + {static} getInstance() : Singleton
+    + operation1()
+    + operation2()
+}
+
+Client x-> Singleton
+
+@enduml

@@ -1,0 +1,33 @@
+@startuml
+skinparam nodesep 70
+
+interface IResult {
+    + GetScore() : int
+    + GetResults() : List<ICheckResult>
+}
+
+interface ICheckResult {
+    + GetFeedback() : IResourceMessage
+    + GetChildFeedback() : IEnumerable<ICheckResult>
+    + GetElement() : ICheckable
+    + GetScore() : int
+    + GetTotalChecks() : int
+    + GetFeedbackType() : FeedbackType
+}
+
+interface IResourceMessage {
+    + GetKey() : String
+    + GetParameters() : String[]
+}
+
+enum FeedbackType {
+    Correct
+    SemiCorrect
+    Incorrect
+}
+
+FeedbackType <.. ICheckResult : < <<use>>
+IResult "1" - "0..*" ICheckResult
+ICheckResult "0..*" -- "1" IResourceMessage
+
+@enduml

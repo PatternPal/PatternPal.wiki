@@ -15,6 +15,8 @@ Dit document is opgedeeld in de volgende hoofdstukken:
 - Systeemarchitectuur;
 - Flow.
 
+***
+
 # Technical choices
 
 ## Code conventies
@@ -35,28 +37,34 @@ mee te geven aan de executable. NDesk simplificeert het aanmaken en uitlezen van
 Om C-sharp code te analyseren wordt er gebruikgemaakt van Roslyn (.NET Compiler Platform). Dit open source platform
 bevat compilers en code analyse API's voor C# en 5 Visual Basic .NET-talen van Microsoft.
 
+***
+
 # Domain
-Het domein van het problemen dat wij oplossen is eigenlijk alleen geschreven C# code.
-Om een beeld te krijgen van het domein voor de oplossing is dit hieronder in een
-domeinmodel weergegeven.
+
+Het domein van het problemen dat wij oplossen is eigenlijk alleen geschreven C# code. Om een beeld te krijgen van het
+domein voor de oplossing is dit hieronder in een domeinmodel weergegeven.
 
 ![src/domain.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/domain.puml)
 
-Belangrijke objecten in het domein zijn de class/interface en het design
-pattern.Verschillende onderdelen worden later in het ontwerp toegelicht.
+Belangrijke objecten in het domein zijn de class/interface en het design pattern.Verschillende onderdelen worden later
+in het ontwerp toegelicht.
+
+***
 
 # System architecture
-Het systeem is opgedeeld in meerdere projecten om zo verantwoordelijkheden op te splitsen
-en om potentiële dubbele code te voorkomen. De projecten zijn opgedeeld in front-end en
-back-end. Deze zijn vervolgens weer verder opgedeeld in projecten, dit is samen met de
-afhankelijkheden tussen projecten weergegeven in het diagram hieronder.
+
+Het systeem is opgedeeld in meerdere projecten om zo verantwoordelijkheden op te splitsen en om potentiële dubbele code
+te voorkomen. De projecten zijn opgedeeld in front-end en back-end. Deze zijn vervolgens weer verder opgedeeld in
+projecten, dit is samen met de afhankelijkheden tussen projecten weergegeven in het diagram hieronder.
 
 **Front-end**
+
 - IDesign.ConsoleApp
 - IDesign.Extension
 - IDesign.CommonRescources
 
 **Back-end**
+
 - IDesign.Core
 - IDesign.Recognizers
 

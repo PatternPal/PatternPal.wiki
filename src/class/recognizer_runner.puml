@@ -1,5 +1,5 @@
 @startuml
-!includesub core.puml!GLOBAL
+!include https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/common/core.puml
 
 package Core {
     class DetermineRelations {

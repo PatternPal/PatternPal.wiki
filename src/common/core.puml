@@ -1,0 +1,20 @@
+@startuml
+package Core {
+    class RecognizerRunner {
+        + {static} DesignPatterns : List<DesignPattern>
+        + {static} EntityNodes : Dictionary<String, EntityNode>
+        + {static} OnProgressUpdate : EventHandler<RecognizerProgress>
+
+        + {static} Run(patterns: List<DesignPattern>) : List<RecognitionResult>
+        + {static} CreateGraph(files: List<String>) : Dictionary<SyntaxTree, String>
+        - {static} ProgressUpdate(percentage: int, status: string)
+    }
+
+    class FileManager {
+        + GetAllCsFilesFromDirectory(directoryPath: String) : List<String>
+        + MakeStringFromFile(filePath: String) : String
+    }
+
+    RecognizerRunner .> FileManager : > <<use>>
+}
+@enduml

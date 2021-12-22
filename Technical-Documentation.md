@@ -15,8 +15,6 @@ Dit document is opgedeeld in de volgende hoofdstukken:
 - Systeemarchitectuur;
 - Flow.
 
-<div style="page-break-after: always"></div>
-
 # Technical choices
 
 ## Code conventies
@@ -37,8 +35,6 @@ mee te geven aan de executable. NDesk simplificeert het aanmaken en uitlezen van
 Om C-sharp code te analyseren wordt er gebruikgemaakt van Roslyn (.NET Compiler Platform). Dit open source platform
 bevat compilers en code analyse API's voor C# en 5 Visual Basic .NET-talen van Microsoft.
 
-<div style="page-break-after: always"></div>
-
 # Domain
 
 Het domein van het problemen dat wij oplossen is eigenlijk alleen geschreven C# code. Om een beeld te krijgen van het
@@ -48,8 +44,6 @@ domein voor de oplossing is dit hieronder in een domeinmodel weergegeven.
 
 Belangrijke objecten in het domein zijn de class/interface en het design pattern.Verschillende onderdelen worden later
 in het ontwerp toegelicht.
-
-<div style="page-break-after: always"></div>
 
 # System architecture
 

@@ -11,7 +11,7 @@ in dit document beschreven hoe en waarom IDesign op deze manier ontwikkeld is.
 
 Dit document is opgedeeld in de volgende hoofdstukken:
 
-- [Logging](./Technical-Documentation_Logging.md)
+- [Logging](./Technical-Documentation_Logging)
 - Technische keuzes;
 - Systeemarchitectuur;
 - Flow.

@@ -8,6 +8,7 @@
     "exclude": [],
     "order": [
       "Home.md",
+      "Contribution.md",
       "Technical-Documentation.md",
       "Patterns.md"
     ]

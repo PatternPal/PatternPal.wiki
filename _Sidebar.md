@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Contribution](./Contribution)
   * [Technical Documentation](./Technical-Documentation)
     * [Logging](./Technical-Documentation_Logging)
   * [Patterns](./Patterns)

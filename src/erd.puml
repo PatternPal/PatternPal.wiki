@@ -1,0 +1,100 @@
+@startuml
+!define pk {method} <b><<PK>></b>
+!define fk <b><<FK>></b>
+
+hide circle
+skinparam linetype ortho
+
+entity Action {
+  + ID : integer(10) pk
+  ===
+  * CommitId : varchar(255)
+  * Time : timestamp
+  SessionId : integer(10) fk
+  * ExerciseId : integer(10)
+  ModeName : varchar(255) fk
+  ActionTypeName : varchar(255) fk
+}
+
+entity Mode {
+  + Name : varchar(255) pk
+  ===
+}
+
+entity ActionType {
+  + Name : varchar(255) pk
+  ===
+}
+
+entity Session {
+  + ID : integer(10) pk
+  ===
+  * ExtensionVersion : integer(10)
+  * StartTime : timestamp
+  * EndTime : timestamp
+  * TimeZone : integer(10)
+}
+
+entity ExtensionError {
+  + ID : integer(10) pk
+  ===
+  * Message : varchar(255)
+  ActionID : integer(10) fk
+}
+
+Action }o-u-|| ActionType
+Action }o-u-|| Mode
+
+Action ||--o{ ExtensionError
+Action }o--|| Session
+
+note left of Action::CommitId
+  GIT somewhere
+end note
+
+note right of ActionType
+  i.e.
+  - compile
+  - run
+  - run_test
+  - IDesign specific actions:
+    - start
+    - analyse
+    - start_exercise
+    - steps
+    - switch_modus
+end note
+
+Mode -[hidden] ActionType
+
+note left of Mode
+  i.e.
+  - practice
+  - just_working
+  - help_me_implement (design pattern)
+end note
+
+note bottom of ExtensionError
+    Error from the extension itself.
+    Multiple with same message can exist.
+    One ExtensionError has one AcionId
+    (of the action during which the error happend)
+end note
+
+Session -[hidden] ExtensionError
+
+note left of Session::TimeZone
+    Ammount plus or min gmt
+    (so for example + 1)
+end note
+
+note right of Action
+    Current idea:
+    every time an action (of the specific type)
+    we log happens, we make a new Action, with a commit
+    the session stays the same until a user closes the IDE
+    (or the specific project / solution)
+    Time is the time the action of the ActionType happend.
+end note
+
+@enduml

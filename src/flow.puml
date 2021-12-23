@@ -22,7 +22,9 @@ loop node in entityNodes
         Runner -> IRecognizer : pattern.Recognize(node)
         IRecognizer -> Check : CheckReturnType()
         Check -> IRecognizer : return true
+
         |||
+
         IRecognizer -> Check : CheckModifierType()
         Check -> IRecognizer : return false
         IRecognizer -> Extension : OnProgressUpdate

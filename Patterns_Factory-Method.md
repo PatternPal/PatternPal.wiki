@@ -1,4 +1,4 @@
-![src/class/patterns/factory_method.puml](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/factory_method.puml)
+![src/class/patterns/factory_method.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/factory_method.puml)
 
 Om het Factory method design pattern te kunnen herkennen moet er gecheckt worden op de volgende onderdelen:
 

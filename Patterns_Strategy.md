@@ -1,4 +1,4 @@
-![src/class/patterns/strategy.puml](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/strategy.puml)
+![src/class/patterns/strategy.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/strategy.puml)
 
 Het strategy pattern biedt uitzend communicatie. Een subject zendt automatisch meldingen uit naar al zijn waarnemers.
 Het subject weet niet hoeveel afhankelijke objecten er zijn. Het is alleen verantwoordelijk voor het uitzenden van

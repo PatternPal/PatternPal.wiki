@@ -1,4 +1,4 @@
-![src/class/patterns/singleton.puml](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/singleton.puml)
+![src/class/patterns/singleton.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/singleton.puml)
 
 Om het Singleton design pattern te kunnen herkennen moet er gecheckt worden op de volgende onderdelen:
 

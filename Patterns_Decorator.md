@@ -1,4 +1,4 @@
-![src/class/patterns/decorator.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/decorator.puml)
+![src/class/patterns/decorator.puml](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/decorator.puml)
 
 **Decorator node:**
 

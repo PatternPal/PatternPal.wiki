@@ -3,7 +3,7 @@ meeste scoort, wordt dat geretourneerd.
 
 # Object adapter
 
-![src/class/patterns/adapter.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml)
+![src/class/patterns/adapter.puml](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml)
 
 Adapter node:
 
@@ -18,7 +18,7 @@ Adapter node:
 
 # Class adapter
 
-![src/class/patterns/adapter.puml&idx=1](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml&idx=1)
+![src/class/patterns/adapter.puml&idx=1](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml&idx=1)
 
 Adapter node:
 

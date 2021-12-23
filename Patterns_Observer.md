@@ -14,7 +14,7 @@ Observer node:
 
 ## Met subject interface
 
-![src/class/patterns/observer.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml)
+![src/class/patterns/observer.puml](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml)
 
 Subject node:
 
@@ -29,7 +29,7 @@ Concrete subject node:
 
 ## Zonder subject interface
 
-![src/class/patterns/observer.puml&idx=1](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml&idx=1)
+![src/class/patterns/observer.puml&idx=1](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml&idx=1)
 
 Concrete subject node:
 

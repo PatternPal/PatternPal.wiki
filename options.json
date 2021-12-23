@@ -13,7 +13,7 @@
     ]
   },
   "separator": "_",
-  "linkTemplate": "https://github.com/super-idesign/designpatternrecognizer/wiki/%s",
+  "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
   "menuOnly": true

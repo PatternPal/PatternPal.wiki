@@ -11,11 +11,12 @@ package "Front-end" {
 package "Back-end" {
   [IDesign.Core] as core
   [IDesign.Recognizers] as recognizer
+  [IDesign.StepByStep] as stepbystep
 
   core <.. recognizer : <<use>>
+  core <.. stepbystep : <<use>>
 }
 
 extension ..> core : <<use>>
 console ..> core : <<use>>
-
 @enduml

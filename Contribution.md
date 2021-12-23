@@ -1,7 +1,7 @@
 # Code conventions
 
-Voor dit project gebruiken we sonarqube [1] om de kwaliteit van de code te verbeteren en deze hetzelfde te houden binnen
-het project. Ook gebruiken we hierbij EditorConfig [2] zodat dezelfde basic code style geforceerd wordt binnen het
+Voor dit project gebruiken we [sonarqube][1] om de kwaliteit van de code te verbeteren en deze hetzelfde te houden binnen
+het project. Ook gebruiken we hierbij [EditorConfig][2] zodat dezelfde basic code style geforceerd wordt binnen het
 project.
 
 In het project gebruiken we verschillende programmeer principes:
@@ -12,15 +12,15 @@ In het project gebruiken we verschillende programmeer principes:
   is en er geen onnodige complexiteit bevindt.
 
 Verder zullen namen van klassen, methodes en documentatie in het Engels geschreven worden zodat er ook later door
-internationale partijen mee gewerkt kan worden. De style van documentatie moet de standaard van Microsoft Documentation
-Comments [3] volgen. Voor inline code comments is geen conventie.
+internationale partijen mee gewerkt kan worden. De style van documentatie moet de standaard van [Microsoft Documentation
+Comments][3] volgen. Voor inline code comments is geen conventie.
 
-De code moet volgens de C# Coding Conventions [4] geschreven worden.
+De code moet volgens de [C# Coding Conventions][4] geschreven worden.
 
-Versies van het project maken gebruik van Sementic Versioning [5]. Om de changelog bij te houden in de repository maken
-wij gebruik van keepachangelog [6]
+Versies van het project maken gebruik van [Sementic Versioning][5]. Om de changelog bij te houden in de repository maken
+wij gebruik van [keepachangelog][6]
 
-De CI/CD maakt gebruikt van bepaalde commit syntax [7] voor versie bumping, deze is niet verplicht te gebruiken maar is
+De CI/CD maakt gebruikt van bepaalde [commit syntax][7] voor versie bumping, deze is niet verplicht te gebruiken maar is
 handig om deze te gebruiken als we bijvoorbeeld willen zorgen dat de versie correct verhoogd wordt.
 
 Voor branch naming gebruiken we de volgende ebnf syntax:
@@ -61,3 +61,11 @@ Voordat een onderdeel van het product wordt toegevoegd aan het eindproduct moet 
   testrapport geregistreerd.
 - Een issue op ready-to-review wordt gereviewd door iemand anders dan diegene die assigned is aan de issue. De feedback
   is verwerkt.
+
+[1]: https://www.sonarqube.org/
+[2]: https://editorconfig.org/
+[3]: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments
+[4]: https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
+[5]: https://semver.org/spec/v2.0.0.html
+[6]: https://keepachangelog.com/en/1.0.0/
+[7]: https://github.com/conventional-changelog/conventional-changelog/tree/master/packages/conventional-changelog-angular

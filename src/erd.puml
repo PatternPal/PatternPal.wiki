@@ -5,7 +5,7 @@
 hide circle
 skinparam linetype ortho
 
-entity Action {
+entity ActionT {
   + ID : integer(10) pk
   ===
   * CommitId : varchar(255)

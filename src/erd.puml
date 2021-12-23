@@ -8,10 +8,10 @@ skinparam linetype ortho
 entity Action {
   + ID : integer(10) pk
   ===
-  * CommitId : varchar(255)
+  * CommitID : varchar(255)
   * Time : timestamp
   SessionId : integer(10) fk
-  * ExerciseId : integer(10)
+  * ExerciseID : integer(10)
   ModeName : varchar(255) fk
   ActionTypeName : varchar(255) fk
 }
@@ -48,8 +48,8 @@ Action }o-u-|| Mode
 Action ||--o{ ExtensionError
 Action }o--|| Session
 
-note left of Action::CommitId
-  GIT somewhere
+note left of Action::CommitID
+  GIT somewhere, or other way of saving
 end note
 
 note right of ActionType

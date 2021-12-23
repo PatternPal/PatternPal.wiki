@@ -3,7 +3,7 @@ meeste scoort, wordt dat geretourneerd.
 
 # Object adapter
 
-![src/class/patterns/adapter.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml)
+![object_adapter]
 
 Adapter node:
 
@@ -18,7 +18,7 @@ Adapter node:
 
 # Class adapter
 
-![src/class/patterns/adapter.puml&idx=1](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml&idx=1)
+![class_adapter]
 
 Adapter node:
 
@@ -29,3 +29,7 @@ Adapter node:
         - Roept een functie van een parent klasse(2p)
         - De methode is niet een instantie van de adaptée return (1p)
         - De methode wordt geïmplementeerd of overschreven (1p)
+
+[object_adapter]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml
+
+[class_adapter]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml&idx=1

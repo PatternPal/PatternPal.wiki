@@ -41,7 +41,7 @@ bevat compilers en code analyse API's voor C# en 5 Visual Basic .NET-talen van M
 Het domein van het problemen dat wij oplossen is eigenlijk alleen geschreven C# code. Om een beeld te krijgen van het
 domein voor de oplossing is dit hieronder in een domeinmodel weergegeven.
 
-![src/domain.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/domain.puml)
+![domain]
 
 Belangrijke objecten in het domein zijn de class/interface en het design pattern.Verschillende onderdelen worden later
 in het ontwerp toegelicht.
@@ -63,4 +63,7 @@ projecten, dit is samen met de afhankelijkheden tussen projecten weergegeven in 
 - IDesign.Core
 - IDesign.Recognizers
 
-![src/system.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/system.puml)
+![system]
+
+[domain]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/domain.puml
+[system]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/system.puml

@@ -1,4 +1,4 @@
-![src/class/patterns/factory_method.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/factory_method.puml)
+![factory_method]
 
 Om het Factory method design pattern te kunnen herkennen moet er gecheckt worden op de volgende onderdelen:
 
@@ -16,3 +16,5 @@ Om het Factory method design pattern te kunnen herkennen moet er gecheckt worden
     - Overerft een product:
       - Die methodes of fields heeft; (1p);
       - Die teruggegeven word
+
+[factory_method]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/factory_method.puml

@@ -1,4 +1,4 @@
-![src/class/patterns/decorator.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/decorator.puml)
+![decorator]
 
 **Decorator node:**
 
@@ -23,3 +23,5 @@
 3. Check of de node een constructor heeft die de component als argument heeft (1pt)
 4. Check of de node een methode overerft van de component (1pt)
 5. Check of de node base aanroept in de methode (1pt)
+
+[decorator]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/decorator.puml 

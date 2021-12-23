@@ -1,4 +1,4 @@
-![src/class/patterns/state.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/state.puml)
+![state]
 
 **State node:**
 
@@ -15,3 +15,5 @@
 **Context node:**
 
 3. Check of de klasse een private field/property heeft (0.5p) met als type de state klasse(1p).
+
+[state]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/state.puml

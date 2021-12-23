@@ -14,7 +14,7 @@ Observer node:
 
 ## Met subject interface
 
-![src/class/patterns/observer.puml](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml)
+![observer_with_interface]
 
 Subject node:
 
@@ -29,7 +29,7 @@ Concrete subject node:
 
 ## Zonder subject interface
 
-![src/class/patterns/observer.puml&idx=1](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml&idx=1)
+![observer_without_interface]
 
 Concrete subject node:
 
@@ -38,3 +38,6 @@ Concrete subject node:
 - Check of de node een klasses (0,33p)
 - Check of de node niks implementeert (0,33p)
 - Check of de node een lijst heeft van Observer nodes (1p)
+
+[observer_with_interface]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml
+[observer_without_interface]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml&idx=1

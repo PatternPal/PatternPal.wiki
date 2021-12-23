@@ -12,13 +12,18 @@ in dit document beschreven hoe en waarom IDesign op deze manier ontwikkeld is.
 Dit document is opgedeeld in de volgende hoofdstukken:
 
 - [Logging](./Technical-Documentation_Logging)
-- [Tools](./Technical-Documentation_Tools);
-- [Architecture](./Technical-Documentation_Architecture);
-- Flow.
+- [Tools](./Technical-Documentation_Tools)
+- [Architecture](./Technical-Documentation_Architecture)
+- Flow
 
 # Domain
 
 Het domein van het problemen dat wij oplossen is eigenlijk alleen geschreven C# code. Om een beeld te krijgen van het
 domein voor de oplossing is dit hieronder in een domeinmodel weergegeven.
+
+![domain]
+
+Belangrijke objecten in het domein zijn de class/interface en het design pattern.Verschillende onderdelen worden later
+in het ontwerp toegelicht.
 
 [domain]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/domain.puml

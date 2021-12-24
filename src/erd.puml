@@ -12,17 +12,17 @@ entity Action {
   * Time : timestamp
   SessionId : integer(10) fk
   * ExerciseID : integer(10)
-  ModeName : varchar(255) fk
-  ActionTypeName : varchar(255) fk
+  ModeID : varchar(255) fk
+  ActionTypeID : varchar(255) fk
 }
 
 entity Mode {
-  + Name : varchar(255) pk
+  + ID : varchar(255) pk
   ===
 }
 
 entity ActionType {
-  + Name : varchar(255) pk
+  + ID : varchar(255) pk
   ===
 }
 
@@ -66,6 +66,16 @@ note right of ActionType
 end note
 
 Mode -[hidden] ActionType
+
+note right of Mode::ID
+ID is also the name
+of the mode
+end note
+
+note right of ActionType::ID
+ID is also the name
+of the ActionType
+end note
 
 note left of Mode
   i.e.

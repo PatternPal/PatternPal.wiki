@@ -1,3 +1,5 @@
+![bridge]
+
 **Abstraction:**
 * The Abstraction should be an abstract class or an interface
 * The Abstraction should be implemented of inherited by at least one other node.
@@ -19,3 +21,5 @@ If Abstraction is an interface:
 * The Implementer should be an interface or an abstract class
 * The Implementer should be inherited or implemented by other classes
 * The Implementer should be used by at least one other node
+
+[bridge]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/bridge.puml

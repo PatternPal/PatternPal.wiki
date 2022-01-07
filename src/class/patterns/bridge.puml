@@ -1,0 +1,26 @@
+@startuml
+
+abstract class Abstraction {
+ - i : Implementer
+ + feature1()
+}
+
+interface Implementer {
+ + method1()
+ + method2()
+}
+
+client -- Abstraction
+Abstraction -> Implementer : uses
+class RefinedAbstraction1 extends Abstraction
+class ConcreteImplementer implements Implementer
+
+note left of client
+   abstraction.feature1()
+end note
+
+note left of Abstraction::feature1()
+   i.method1()
+end note
+
+@enduml

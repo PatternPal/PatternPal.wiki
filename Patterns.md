@@ -6,3 +6,4 @@
     * [Singleton](./Patterns_Singleton)
     * [State](./Patterns_State)
     * [Strategy](./Patterns_Strategy)
+    * [Bridge](./Patterns_Bridge)

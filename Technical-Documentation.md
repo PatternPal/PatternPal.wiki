@@ -19,6 +19,6 @@ The domain of the problems we fix is only written in C# code. To get a better vi
 
 ![domain]
 
-Important objects in the domain are the class/interface and the design patterns. Different elements will be explained in a later chapter.
+Important objects in the domain are the 'Class/Interface and the "Design pattern' fields. Different elements will be explained in a later chapter.
 
 [domain]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/domain.puml

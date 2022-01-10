@@ -6,7 +6,7 @@ In these instructions, we will be using the strategy pattern as an example.
 
 ### 1.1. Creating a new .resx file
 In the IDesign.StepByStep project, navigate to the Resources/Instructions folder. 
-In this folder, add a new .resx file for the pattern you want to add.
+In this folder, create a new .resx file for the pattern you want to add.
 For the strategy pattern, the filename would be _StrategyInstructions.resx_
 
 ### 1.2. Filling the Resources file with instructions
@@ -20,7 +20,7 @@ In the Value column, add the instruction text that should be shown in the extens
 ## 2. Creating a new instruction set
 
 ### 2.1. Creating a new InstructionSet class.
-In the IDesign.StepByStep project, navigate to the InstructionSets folder. In this folder, add a new class for the pattern you want to add. For the strategy pattern, the class name would be _StrategyInstructionSet.cs_
+In the IDesign.StepByStep project, navigate to the InstructionSets folder. In this folder, create a new class for the pattern you want to add. For the strategy pattern, the class name would be _StrategyInstructionSet.cs_
 
 ### 2.2. Implementing the correct interface
 Edit the class so it implements the _IInstructionSet_ interface.

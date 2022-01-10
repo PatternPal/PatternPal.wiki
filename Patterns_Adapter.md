@@ -1,20 +1,18 @@
-Het adapter pattern is op twee manieren te implementeren. Deze worden allebei getest en feedback voor de manier die het
-meeste scoort, wordt dat geretourneerd.
+The adapter pattern can be implemented in two ways. They both get tested and feedback will be given for the method that scores the most points.
 
 # Object adapter
 
 ![object_adapter]
 
 Adapter node:
-
-- Check of de node tenminste 1 overerving of implementatie heeft (1p)
-- Check of de node tenminste 1 adaptée heeft waarvoor geld:
-    - Wordt gebruikt door de adapter (1p)
-    - Staat als variabele in de adapter waarvoor geldt:
-        - Dat voor elke methode in de adapter:
-            - De variabele gebruikt wordt in de methode (2p)
-            - De methode niet een instantie van de adaptée teruggeeft;(1p)
-            - De methode wordt geïmplementeerd of overschreven (1p)
+- Check if the node has atleast one interitance or implementation (1p)
+- Check if the node has atleast one adaptée that meets the following requirements:
+    - Is being used by the adapter (1p)
+    - Is being used as a variable by the adapter meets the following requirements:
+        - That for every method in the adapter:
+            - The variable is being used in the method (2p)
+            - The method doesn't return an instance of the adaptée (1p)
+            - The method isn't implemented or overwritten (1p)
 
 # Class adapter
 
@@ -22,13 +20,13 @@ Adapter node:
 
 Adapter node:
 
-- Check of de node tenminste 2 overervingen of implementaties heeft (1p)
-- Check of de node tenminste 1 adaptée heeft waarvoor geld:
-    - Dat deze door de adapter wordt overgeërfd (2p)
-    - Voor elke methode in de adapter geld:
-        - Roept een functie van een parent klasse(2p)
+- Check if the node has atleast two inheritances or implementations (1p)
+- Check if the node has atleast one adaptée that meets the following the requirements:
+    - That it isn't being inherited by the adapter (2p)
+    - That for every method in the adapter the following requirements apply:
+        - Calls a function from the parent class (2p)
         - De methode is niet een instantie van de adaptée return (1p)
-        - De methode wordt geïmplementeerd of overschreven (1p)
+        - The method is implemented or overwritten (1p)
 
 [object_adapter]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml
 

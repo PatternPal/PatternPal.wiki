@@ -1,28 +1,22 @@
 # Code conventions
 
-Voor dit project gebruiken we [EditorConfig][2] zodat dezelfde basic code style geforceerd wordt binnen
-het project.
+We use [EditorConfig][2] to force the same basic code style within this project.
 
-In het project gebruiken we verschillende programmeer principes:
+We use a few programming principles:
 
-- DRY: Don’t Repeat Yourself (herhaal jezelf niet), dit voorkomt meerdere stukken code die hetzelfde doel bereiken.
-- SOLID, betekent dat de code in het project makkelijk te onderhouden en uit te breiden is.
-- KISS: Keep It Short, Stupid (houdt het kort en simpel), wat ervoor zorgt dat de geschreven code makkelijk te begrijpen
-  is en er geen onnodige complexiteit bevindt.
+- DRY: Don’t Repeat Yourself. This prevents multiple pieces of code that have the same purpose.
+- [SOLID](https://www.freecodecamp.org/news/solid-principles-explained-in-plain-english/): The code in this project should be easy to maintain and expand.
+- KISS: Keep It Short, Stupid. The code is easy to understand and uses no unnecessary complexities.
 
-Verder zullen namen van klassen, methodes en documentatie in het Engels geschreven worden zodat er ook later door
-internationale partijen mee gewerkt kan worden. De style van documentatie moet de standaard
-van [Microsoft Documentation Comments][3] volgen. Voor inline code comments is geen conventie.
+The classnames, method names and documentation will be written in English so that international parties can easily use and participate in the development of the project. When writing documentation the [Microsoft Documentation Comments][3] standard must be used. Inline comments have no conventions.
 
-De code moet volgens de [C# Coding Conventions][4] geschreven worden.
+The code must conform to the [C# Coding Conventions][4].
 
-Versies van het project maken gebruik van [Sementic Versioning][5]. Om de changelog bij te houden in de repository maken
-wij gebruik van [keepachangelog][6]
+Project versions use [Sementic Versioning][5]. To update the changelog we use [keepachangelog][6].
 
-De CI/CD maakt gebruikt van bepaalde [commit syntax][7] voor versie bumping, deze is niet verplicht te gebruiken maar is
-handig om deze te gebruiken als we bijvoorbeeld willen zorgen dat de versie correct verhoogd wordt.
+The CI/CD uses certain [commit syntax][7] for version bumping, using this syntax isn't required but is considered helpful to correctly increase the project version.
 
-Voor branch naming gebruiken we de volgende ebnf syntax:
+Branch naming uses the following ebnf syntax:
 
 ```ebnf
 branch_name    ::= default_branch | (branch_type, "/", [github_issue, "-"], description); 
@@ -32,34 +26,28 @@ github_issue   ::= "#", postive_number;
 description    ::= letter, {letter | "-"};
 ```
 
-Voor version control gebruiken we Github. Voor issues en pull requesten worden de templates die in de repository staan
-gebruikt.
+Version control will be handled by GitHub. When adding an issue or pull request use the template that is provided and that can be found within the repository.
 
 ## Testing
 
-Voor alles dat getest kan worden met unit tests gebruiken we Nunit. Wanneer dit niet mogelijk is beschrijven we de test
-case in een apart document met het gewenste resultaat. Alleen hoofdfunctionaliteiten zijn verplicht om te testen.
+We mainly use NUnit to test our code. When NUnit can't be used we describe test cases and their desirable result. Only main functionalities are required to be tested.
 
 # Definition of Done
 
-Voordat een onderdeel van het product wordt toegevoegd aan het eindproduct moet het aan de volgende eisen voldoen:
-
-- Er zijn unit tests geschreven waar relevant en alle unit testen falen niet. Met uitzondering van uitleg van de falende
-  test.
-- De code is voorzien van commentaar. (Zie code conventies)
-- De code is gecommit naar github naar de branch van deze functie
-- De changelog is aangepast met de gemaakte aanpassingen
-- Er is een pullrequest aangemaakt naar development, en is door 2 projectleden goedgekeurd.
-- De pullrequest is gemerged naar development.
-- Functioneel ontwerp wordt zo nodig bijgewerkt;
-- Technisch ontwerp wordt zo nodig bijgewerkt;
+Before a new functionality can be added to the product it must satisfy these requirements:
+- Unit tests will be made when relevant and all tests succeed. The only exception is when a valid explanation is provided as to why the test fails.
+- The code has comments (refer to # Code conventions)
+- The code is commited to the correct branch.
+- The changelog is adjusted with changes that have been made.
+- A pull request has been made to development and it has been approved by two project members.
+- The pull request has been merged to development.
+- The Functional design has been updated if needed.
+- The Technical design has been updated if needed.
 - (Sonarqube)
-- De geschreven code voldoet aan de opgestelde code conventies. Zie document Code Conventions;
-- De code voldoet aan de acceptatiecriteria van de issue.
-- Waar nodig worden er test scenario’s opgesteld en wordt de issue functioneel getest. De resultaten worden in het
-  testrapport geregistreerd.
-- Een issue op ready-to-review wordt gereviewd door iemand anders dan diegene die assigned is aan de issue. De feedback
-  is verwerkt.
+- The code must meet the code conventions. (refer to # Code conventions).
+- The code must meet the acceptation criteria that have been assigned to the issue.
+- When functional testing is needed a test report has been made. The results will be registered in the test report.
+- An issue on ready-to-review will be reviewed by someone other than the assignee(s). The provided feedback will be revised and incorporated.
 
 [1]: https://www.sonarqube.org/
 

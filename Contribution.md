@@ -43,7 +43,6 @@ Before a new functionality can be added to the product it must satisfy these req
 - The pull request has been merged to development.
 - The Functional design has been updated if needed.
 - The Technical design has been updated if needed.
-- (Sonarqube)
 - The code must meet the code conventions. (refer to # Code conventions).
 - The code must meet the acceptation criteria that have been assigned to the issue.
 - When functional testing is needed a test report has been made. The results will be registered in the test report.

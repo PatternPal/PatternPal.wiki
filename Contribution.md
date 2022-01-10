@@ -1,7 +1,6 @@
 # Code conventions
 
-Voor dit project gebruiken we [sonarqube][1] om de kwaliteit van de code te verbeteren en deze hetzelfde te houden
-binnen het project. Ook gebruiken we hierbij [EditorConfig][2] zodat dezelfde basic code style geforceerd wordt binnen
+Voor dit project gebruiken we [EditorConfig][2] zodat dezelfde basic code style geforceerd wordt binnen
 het project.
 
 In het project gebruiken we verschillende programmeer principes:

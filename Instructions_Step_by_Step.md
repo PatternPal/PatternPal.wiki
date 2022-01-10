@@ -64,7 +64,7 @@ foreach (DictionaryEntry entry in resourceSet)
 Replace _StrategyInstructions_ with the name of the Resources file you created in step 1.
 
 ### 2.7 Adding the constructor
-Create a constructor for the instruction set. Make this instructor call the SetInstructions() method.
+Create a constructor for the instruction set. Make this contructor call the SetInstructions() method.
 ```cs
 public StrategyInstructionSet()
 {

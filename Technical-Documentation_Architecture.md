@@ -1,6 +1,4 @@
-Het systeem is opgedeeld in meerdere projecten om zo verantwoordelijkheden op te splitsen en om potentiële dubbele code
-te voorkomen. De projecten zijn opgedeeld in front-end en back-end. Deze zijn vervolgens weer verder opgedeeld in
-projecten, dit is samen met de afhankelijkheden tussen projecten weergegeven in het diagram hieronder.
+The system has been divided into multiple projects to split up responsibilities and to prevent potentional duplicate code. These projects are divided into front-end and back-end. And these projects are further divided into other projects. The diagram below contains an explanation about how these projects are interconnected. 
 
 **Front-end**
 

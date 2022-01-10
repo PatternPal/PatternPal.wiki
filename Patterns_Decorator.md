@@ -2,26 +2,25 @@
 
 **Decorator node:**
 
-1. Check of de node een abstracte klasse is (0.5pt)
-2. Check of de node een component overerft of implementeert (1pt)
-3. Check of de node overgeërfd wordt door een concrete decorator (1pt)
-4. Check of de node een constructor heeft die public of protected is en of de node een constructor heeft die de
-   component als parameter heeft (2pt)
-5. Check of de node een property of field heeft die de component bevat (2pt)
+1. Check if the node an abstract class is. (0.5p)
+2. Check if the node implements or inherents a component (0.5p)
+3. Check if the node is being inherited by a concrete decorator (1p)
+3. Check if the node has a public or protected constructor and if the constructor has a component as parameter. (2p)
+4. Check if the node has a property or field that contains the component (2p) 
 
 **Component node:**
 
-1. Check of de node methodes heeft (1pt)
-2. Check of de node minstens 2 implementaties heeft (1pt)
+1. Check if the node has methods (1p)
+2. Check if the node has atleast two implementations (1p)
    Concrete component node:
-3. Check of de node een methode overerft van de component (1pt)
+3. Check if the node inherits a method from the component (1p)
 
 **Concrete decorator node:**
 
-1. Check of de node een constructor heeft die public is (1pt)
-2. Check of de node een constructor heeft die de component als parameter heeft (1pt)
-3. Check of de node een constructor heeft die de component als argument heeft (1pt)
-4. Check of de node een methode overerft van de component (1pt)
-5. Check of de node base aanroept in de methode (1pt)
+1. Check if the node a public constructor has (1p)
+2. Check if the node a constructor has that contains the component as a parameter (1p)
+3. Check if the node a constructor has that contains the component as an argument (1p)
+4. Check if the node inherits a method from the component (1p)
+5. Check if the node calls the base in the method (1p)
 
 [decorator]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/decorator.puml 

@@ -10,7 +10,7 @@ entity Action {
   ===
   * CommitID : varchar(255)
   * Time : timestamp
-  SessionId : integer(10) fk
+  SessionId : varchar(36) fk
   * ExerciseID : integer(10)
   ModeID : varchar(255) fk
   ActionTypeID : varchar(255) fk
@@ -27,11 +27,11 @@ entity ActionType {
 }
 
 entity Session {
-  + ID : integer(10) pk
+  + ID : varchar(36) pk
   ===
   * ExtensionVersion : integer(10)
-  * StartTime : timestamp
-  * EndTime : timestamp
+  * StartSession : timestamp
+  * EndSession : timestamp
   * TimeZone : integer(10)
 }
 
@@ -50,6 +50,10 @@ Action }o--|| Session
 
 note left of Action::CommitID
   GIT somewhere, or other way of saving
+end note
+
+note left of Session::ID
+This is a uuid
 end note
 
 note right of ActionType

@@ -10,11 +10,11 @@ In this folder, create a new .resx file for the pattern you want to add.
 For the strategy pattern, the filename would be _StrategyInstructions.resx_
 
 ### 1.2. Filling the Resources file with instructions
-The Resources file contains a Name column and a Value column.
+The Resources file contains a _Name_ column and a _Value_ column.
 
-In the Name column, add the number of the instruction (starting with 1).
+In the _Name_ column, add the number of the instruction (starting with 1).
 
-In the Value column, add the instruction text that should be shown in the extension.
+In the _Value_ column, add the instruction text that should be shown in the extension.
 (Note: Because of Visual Studio auto-sorting, once you exit the file and re-open it, the order of instructions might get disorganized. It will still work however).
 
 ## 2. Creating a new instruction set

@@ -2,6 +2,7 @@
   * [Contribution](./Contribution)
   * [Technical Documentation](./Technical-Documentation)
     * [Architecture](./Technical-Documentation_Architecture)
+      * [C4 model](./Technical-Documentation_C4-model)   
     * [Logging](./Technical-Documentation_Logging)
     * [Tools](./Technical-Documentation_Tools)
   * [Patterns](./Patterns)

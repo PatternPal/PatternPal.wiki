@@ -2,18 +2,21 @@
 
 **State node:**
 
-1. Check of de node een interface is of een abstracte klasse (2p);
-2. Check of de klasse een methode bevat met als returntype void (1p) en een lege body(1p);
-3. Check of de klasse wordt gebruikt (usedBy) minimaal 1 andere klasse (0.5p).
+1. Check if the node is an abstract class or has an interface (2p)
+2. Check if the class contains a method that:
+   - returns type void (1p)
+   - has an empty body (1p)
+3. Check if the class is used by atleast one other class (0.5p)
 
 **Concrete state node:**
 
-1. Check of de klasse de state klasse overerft/implementeerd;
-2. Check of de klasse een methode bevat met void als returntype (1p), een nieuwe state aanmaakt die niet gelijk is aan
-   zichzelf (2p).
+1. Check if the class inherits or implements the state class
+2. Check if the class contains a method that:
+   - returns type void (1p)
+   - makes a new state that's different than itself (2p)
 
 **Context node:**
 
-3. Check of de klasse een private field/property heeft (0.5p) met als type de state klasse(1p).
+3. Check if the class has a private field or property (0.5p) that has a state class as it's type (1p)
 
 [state]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/state.puml

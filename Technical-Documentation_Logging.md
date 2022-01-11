@@ -108,3 +108,32 @@ message	string (nullable)
 actionID*	integer($int32)
 
 }
+
+# BuildEvents
+To recognize when a user builds, rebuilds, cleans or deploys a solution or project we use BuildEvents. There are [multiple](https://docs.microsoft.com/en-us/dotnet/api/envdte.buildevents?view=visualstudiosdk-2022) BuildEvents we can use but currently we only use the OnBuildDone event. This event fires everytime a user executes one of the above mentioned actions. 
+
+The OnBuildDone event uses the BuildEvents Interface that's in the EnvDTE namespace. Before you can use the EnvDTE namespace you first have to make an DTE object. This can be done by using the GetService(Type serviceType) method and cast that to an DTE object. An example: 
+
+`DTE dte = (DTE)GetService(typeof(DTE));`
+
+Do note that you can only get a valid DTE object in a class that implements or inherits a Package or AsyncPackage. Also, these BuildEvents don't work in Visual Studio 2019.
+
+## SubscribeBuildEvents.cs
+The SubcribeBuildEvents class handles the implementation of the OnBuildDone event. The implementation consists of two steps:
+1. The method that will be executed when the event fires
+
+```csharp
+private static async void BuildEvents_OnBuildDone(EnvDTE.vsBuildScope Scope, EnvDTE.vsBuildAction Action) {
+    if (package.DoLogData) {
+        try { await LoggingApiClient.PostActionAsync(Action); }
+        catch (Exception ex) { }
+    }
+}
+```
+
+2. The subscription to the eventhandler
+```csharp
+dte.Events.BuildEvents.OnBuildDone += BuildEvents_OnBuildDone;
+```
+
+When adding a new BuildEvent the same steps can be followed

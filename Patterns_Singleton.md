@@ -1,15 +1,15 @@
 ![singleton]
 
-Om het Singleton design pattern te kunnen herkennen moet er gecheckt worden op de volgende onderdelen:
+To recognize the Singleton design pattern it has to meet the following requirements:
 
-- De Singleton klasse bevat een private constructor (0.5p);
-- De Singleton klasse bevat een methode:
-    - De methode is static; (1p);
-    - De methode geeft een een instantiatie van zichzelf terug; (1p);
-    - De methode geeft een klasse terug die aangemaakt wordt in de methode; (1p);
-- De Singleton klasse bevat een field
-    - Het field is private; (1p);
-    - Het field is static; (1p);
-    - Het field is zichzelf als type; (1p);
+- The Singleton class has a private constructor (0.5p)
+- The Singleton class has a method that meets the following requirements:
+  - The method is static (1p)
+  - The method returns an instance of itself (1p)
+  - The method returns a class that's being declared in the same method (1p)
+- The Singleton class contains a field that meets the following requirements:
+  - The field is private (1p)
+  - The field is static (1p)
+  - The type of the field is itself (1p)
 
 [singleton]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/singleton.puml

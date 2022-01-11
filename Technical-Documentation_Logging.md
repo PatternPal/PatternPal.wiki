@@ -9,19 +9,14 @@
 Adds a session to the database
 
 Request body:
-
+```
 {
-
 extensionVersion*	integer($int32)
-
 startSession*	        string($date-time)
-
 endSession	        string($date-time)
-
 timeZone*	        integer($int32)
-
 }
-
+```
 
 ## PUT /api/Logging/Sessions/EndSession/{id}
 
@@ -34,35 +29,26 @@ Put the id of the session which is ending in the path, and in the query put a da
 Adds an Action to the Database
 
 Request body:
-
+```
 {
-
 commitID	string (nullable)
-
 exerciseID	integer($int32)
-
 time*	        string($date-time)
-
 sessionID*	string($uuid)
-
 actionTypeID*	string
-
 modeID*	        string
-
 }
-
+```
 ## POST /api/Logging/ActionTypes
 
 Adds an actiontype to the database
 
 Request body:
-
+```
 {
-
 id*	string
-
 }
-
+```
 (the id is also the name, so for example for a test action, the id would be "Test")
 
 ## POST /api/Logging/Modes
@@ -70,13 +56,11 @@ id*	string
 Adds a mode to the database
 
 Request body:
-
+```
 {
-
 id*	string
-
 }
-
+```
 (the id is also the name)
 
 ## POST /api/Logging/ExtensionErrors
@@ -84,30 +68,24 @@ id*	string
 Adds an extension error to the database (this is for logging errors caused by the extension)
 
 Request body:
-
+```
 {
-
 message	        string (nullable)
-
 actionID*	integer($int32)
-
 }
-
+```
 ## PUT /api/Logging/ExtensionErrors/{id}
 
 Updates information in an extension error entity
 
 Request body:
-
+```
 {
-
 id*	integer($int32)
-
 message	string (nullable)
-
 actionID*	integer($int32)
-
 }
+```
 
 # BuildEvents
 To recognize when a user builds, rebuilds, cleans or deploys a solution or project we use BuildEvents. There are [multiple](https://docs.microsoft.com/en-us/dotnet/api/envdte.buildevents?view=visualstudiosdk-2022) BuildEvents we can use but currently we only use the OnBuildDone event. This event fires everytime a user executes one of the above mentioned actions. 

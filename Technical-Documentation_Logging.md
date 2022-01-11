@@ -9,12 +9,12 @@
 Adds a session to the database
 
 Request body:
-```
+```openapi
 {
-extensionVersion*	integer($int32)
-startSession*	        string($date-time)
-endSession	        string($date-time)
-timeZone*	        integer($int32)
+	extensionVersion*		integer($int32)
+	startSession*	        string($date-time)
+	endSession		        string($date-time)
+	timeZone*	    	    integer($int32)
 }
 ```
 
@@ -31,12 +31,12 @@ Adds an Action to the Database
 Request body:
 ```
 {
-commitID	string (nullable)
-exerciseID	integer($int32)
-time*	        string($date-time)
-sessionID*	string($uuid)
-actionTypeID*	string
-modeID*	        string
+	commitID		string (nullable)
+	exerciseID		integer($int32)
+	time*	        string($date-time)
+	sessionID*		string($uuid)
+	actionTypeID*	string
+	modeID*	        string
 }
 ```
 ## POST /api/Logging/ActionTypes
@@ -46,7 +46,7 @@ Adds an actiontype to the database
 Request body:
 ```
 {
-id*	string
+	id*		string
 }
 ```
 (the id is also the name, so for example for a test action, the id would be "Test")
@@ -58,7 +58,7 @@ Adds a mode to the database
 Request body:
 ```
 {
-id*	string
+	id*		string
 }
 ```
 (the id is also the name)
@@ -70,8 +70,8 @@ Adds an extension error to the database (this is for logging errors caused by th
 Request body:
 ```
 {
-message	        string (nullable)
-actionID*	integer($int32)
+	message	        string (nullable)
+	actionID*		integer($int32)
 }
 ```
 ## PUT /api/Logging/ExtensionErrors/{id}
@@ -81,9 +81,9 @@ Updates information in an extension error entity
 Request body:
 ```
 {
-id*	integer($int32)
-message	string (nullable)
-actionID*	integer($int32)
+	id*			integer($int32)
+	message		string (nullable)
+	actionID*	integer($int32)
 }
 ```
 

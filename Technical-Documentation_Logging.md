@@ -114,7 +114,9 @@ To recognize when a user builds, rebuilds, cleans or deploys a solution or proje
 
 The OnBuildDone event uses the BuildEvents Interface that's in the EnvDTE namespace. Before you can use the EnvDTE namespace you first have to make an DTE object. This can be done by using the GetService(Type serviceType) method and cast that to an DTE object. An example: 
 
-`DTE dte = (DTE)GetService(typeof(DTE));`
+```csharp
+DTE dte = (DTE)GetService(typeof(DTE));
+```
 
 Do note that you can only get a valid DTE object in a class that implements or inherits a Package or AsyncPackage. Also, these BuildEvents don't work in Visual Studio 2019.
 

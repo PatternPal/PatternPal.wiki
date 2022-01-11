@@ -1,4 +1,5 @@
 ![strategy]
+
 The Strategy pattern broadcasts communication. A subject automatically broadcasts notifications to all of it's observers. The subject doens't know how many indepent objects there are. It's only responsibility is to broadcast these notifications.
 
 **Strategy klasse:**

@@ -1,23 +1,20 @@
 ![strategy]
-
-Het strategy pattern biedt uitzend communicatie. Een subject zendt automatisch meldingen uit naar al zijn waarnemers.
-Het subject weet niet hoeveel afhankelijke objecten er zijn. Het is alleen verantwoordelijk voor het uitzenden van
-meldingen.
+The Strategy pattern broadcasts communication. A subject automatically broadcasts notifications to all of it's observers. The subject doens't know how many indepent objects there are. It's only responsibility is to broadcast these notifications.
 
 **Strategy klasse:**
 
-1. Check of de node een interface is of een abstracte klasse; (2p);
-2. Check of de node een methode bevat met een lege body (1p);
-3. Check of de klasse wordt gebruikt (usedBy) minimaal 1 andere klasse (1p).
+1. Check if the node is an interface or an abstract class (2p)
+2. Check if the node contains a method with an empty body (1p)
+3. Check if the class is being used by atleast one other class (1p)
 
 **Concrete strategy klasse:**
 
-1. Check of de klasse de strategy klasse overerft/implementeerd;
-2. Check of de klasse geen gebruik maakt (uses) van de context klasse (1p);
-3. Check of de klasse geen object van een andere klasse aanmaakt (2p).
+1. Check if the class inherits or implements the strategy class
+2. Check if the class doesn't use the context class (1p)
+3. Check if the class doens't instantiate or declare any objects from another class (2p)
 
 **Context klasse:**
 
-1. Check of de klasse een private (0.5p) field/property bevat met als type de strategy klasse (1p).
+1. Check if the class has a privaty field or property (0.5p) that has a strategy class as type (1p)
 
 [strategy]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/strategy.puml

@@ -136,4 +136,4 @@ private static async void BuildEvents_OnBuildDone(EnvDTE.vsBuildScope Scope, Env
 dte.Events.BuildEvents.OnBuildDone += BuildEvents_OnBuildDone;
 ```
 
-When adding a new BuildEvent the same steps can be followed
+When adding a new BuildEvent the same steps can be followed.

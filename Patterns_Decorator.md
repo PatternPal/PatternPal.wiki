@@ -11,7 +11,7 @@
 **Component node:**
 
 1. Check if the node has methods (1p)
-2. Check if the node has atleast two implementations (1p)
+2. Check if the node has atleast two implementations (1p)   
    Concrete component node:
 3. Check if the node inherits a method from the component (1p)
 

@@ -15,6 +15,7 @@
    Concrete component node:
 3. Check if the node inherits a method from the component (1p)
 
+
 **Concrete decorator node:**
 
 1. Check if the node a public constructor has (1p)

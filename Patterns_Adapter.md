@@ -8,7 +8,7 @@ Adapter node:
 - Check if the node has atleast one interitance or implementation (1p)
 - Check if the node has atleast one adaptée that meets the following requirements:
     - Is being used by the adapter (1p)
-    - Is being used as a variable by the adapter meets the following requirements:
+    - Is being used as a variable by the adapter and meets the following requirements:
         - That for every method in the adapter:
             - The variable is being used in the method (2p)
             - The method doesn't return an instance of the adaptée (1p)

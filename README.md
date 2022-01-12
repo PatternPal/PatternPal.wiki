@@ -14,3 +14,14 @@ github-wiki-sidebar --silent
 ```
 
 To inspect or modify the options of the tool see `options.json`
+
+## Generating PDF
+
+To generate a PDF from the wiki we use [pandoc](https://pandoc.org/)
+
+It is required to install it. [See pandoc docs for more info](https://pandoc.org/installing.html)
+
+When you have pandoc you can generate a PDF with:
+```shell
+sh ./pandoc/convert.bash
+```

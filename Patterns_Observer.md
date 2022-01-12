@@ -2,7 +2,7 @@ There are two ways to implement the observer pattern: with an interface or witho
 
 The implementation of the observer is in both cases the same therefore we use the same checks.
 
-#Observer checks
+# Observer checks
 
 Observer node:
 

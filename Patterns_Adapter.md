@@ -25,7 +25,7 @@ Adapter node:
     - That it isn't being inherited by the adapter (2p)
     - That for every method in the adapter the following requirements apply:
         - Calls a function from the parent class (2p)
-        - De methode is niet een instantie van de adaptée return (1p)
+        - The method isn't an instance of what the adaptée returns (1p)
         - The method is implemented or overwritten (1p)
 
 [object_adapter]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/adapter.puml

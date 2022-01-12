@@ -1,8 +1,7 @@
 @startuml
-
 skinparam linetype ortho
 
-package "Front-end" {
+package "Front-end" as frontend {
   [IDesign.CommonResources] as common
   [IDesign.ConsoleApp] as console
   [IDesign.Extension] as extension
@@ -11,15 +10,23 @@ package "Front-end" {
   common <.. extension : <<use>>
 }
 
-package "Back-end" {
+package "Back-end" as backend {
   [IDesign.Core] as core
   [IDesign.Recognizers] as recognizer
   [IDesign.StepByStep] as stepbystep
+  [IDesign.SyntaxTree] as syntax
 
-  core <.. recognizer : <<use>>
   core <.. stepbystep : <<use>>
+  core ..> recognizer : <<use>>
+  syntax <.u. recognizer : <<use>>
+}
+
+package "Logging" as logging {
+  [IDesign.LoggingApi] as api
 }
 
 extension ..> core : <<use>>
 console ..> core : <<use>>
+extension ..> stepbystep : <<use>>
+
 @enduml

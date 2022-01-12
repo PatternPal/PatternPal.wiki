@@ -10,6 +10,8 @@ The system has been divided into multiple projects to split up responsibilities 
 
 - IDesign.Core
 - IDesign.Recognizers
+- IDesign.SyntaxTree
+- IDesign.StepByStep
 
 ![system]
 

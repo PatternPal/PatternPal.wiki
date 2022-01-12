@@ -2,10 +2,10 @@
 
 **Decorator node:**
 
-1. Check if the node an abstract class is. (0.5p)
+1. Check if the node an abstract class is (0.5p)
 2. Check if the node implements or inherents a component (0.5p)
 3. Check if the node is being inherited by a concrete decorator (1p)
-3. Check if the node has a public or protected constructor and if the constructor has a component as parameter. (2p)
+3. Check if the node has a public or protected constructor and if the constructor has a component as parameter (2p)
 4. Check if the node has a property or field that contains the component (2p) 
 
 **Component node:**

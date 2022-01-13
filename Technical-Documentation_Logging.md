@@ -96,7 +96,7 @@ The OnBuildDone event uses the BuildEvents Interface that's in the EnvDTE namesp
 DTE dte = (DTE)GetService(typeof(DTE));
 ```
 
-Do note that you can only get a valid DTE object in a class that implements or inherits a Package or AsyncPackage. Also, these BuildEvents don't work in Visual Studio 2019.
+Do note that you can only get a valid DTE object in a class that implements or inherits a Package or AsyncPackage.
 
 ## SubscribeBuildEvents.cs
 The SubcribeBuildEvents class handles the implementation of the OnBuildDone event. The implementation consists of two steps:

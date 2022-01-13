@@ -11,7 +11,6 @@ This document has been divided in four chapters:
 - [Logging](./Technical-Documentation_Logging)
 - [Tools](./Technical-Documentation_Tools)
 - [Architecture](./Technical-Documentation_Architecture)
-- Flow
 
 # Domain
 

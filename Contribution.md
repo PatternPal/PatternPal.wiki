@@ -12,7 +12,7 @@ The classnames, method names and documentation will be written in English so tha
 
 The code must conform to the [C# Coding Conventions][4].
 
-Project versions use [Sementic Versioning][5]. To update the changelog we use [keepachangelog][6].
+Project versions use [Semantic Versioning][5]. To update the changelog we use [keepachangelog][6].
 
 The CI/CD uses certain [commit syntax][7] for version bumping, using this syntax isn't required but is considered helpful to correctly increase the project version.
 
@@ -41,7 +41,6 @@ Before a new functionality can be added to the product it must satisfy these req
 - The changelog is adjusted with changes that have been made.
 - A pull request has been made to development and it has been approved by two project members.
 - The pull request has been merged to development.
-- The Functional design has been updated if needed.
 - The Technical design has been updated if needed.
 - The code must meet the code conventions. (refer to # Code conventions).
 - The code must meet the acceptation criteria that have been assigned to the issue.

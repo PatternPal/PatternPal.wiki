@@ -19,4 +19,4 @@
 
 3. Check if the class has a private field or property (0.5p) that has a state class as it's type (1p)
 
-[state]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/state.puml
+[state]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/patterns/state.puml

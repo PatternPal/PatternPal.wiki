@@ -37,5 +37,5 @@ Concrete subject node:
 - Check if the node implements nothing (0.33p)
 - Check if the node has a list of Observer nodes (1p)
 
-[observer_with_interface]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml
-[observer_without_interface]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/observer.puml&idx=1
+[observer_with_interface]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/patterns/observer.puml
+[observer_without_interface]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/patterns/observer.puml&idx=1

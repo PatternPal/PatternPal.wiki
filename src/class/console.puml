@@ -1,5 +1,5 @@
 @startuml
-!include https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/common/core.puml
+!include https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/common/core.puml
 
 package ConsoleApp {
     class Program {

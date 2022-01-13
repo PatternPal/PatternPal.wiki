@@ -16,4 +16,4 @@ To recognize the Factory Method design pattern it has to meet the following requ
       - has methods or fields (1p)
       - gets returnt
 
-[factory_method]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/factory_method.puml
+[factory_method]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/patterns/factory_method.puml

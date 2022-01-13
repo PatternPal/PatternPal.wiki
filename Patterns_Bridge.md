@@ -22,4 +22,4 @@ If Abstraction is an interface:
 * The Implementer should be inherited or implemented by other classes
 * The Implementer should be used by at least one other node
 
-[bridge]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/bridge.puml
+[bridge]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/patterns/bridge.puml

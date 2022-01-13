@@ -12,4 +12,4 @@ To recognize the Singleton design pattern it has to meet the following requireme
   - The field is static (1p)
   - The type of the field is itself (1p)
 
-[singleton]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/singleton.puml
+[singleton]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/patterns/singleton.puml

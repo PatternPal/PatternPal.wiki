@@ -16,4 +16,4 @@ The system has been divided into multiple projects to split up responsibilities 
 ![system]
 
 
-[system]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/system.puml
+[system]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/system.puml

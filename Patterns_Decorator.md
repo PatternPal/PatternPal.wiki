@@ -24,4 +24,4 @@
 4. Check if the node inherits a method from the component (1p)
 5. Check if the node calls the base in the method (1p)
 
-[decorator]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/super-idesign/designpatternrecognizer/src/class/patterns/decorator.puml 
+[decorator]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/patterns/decorator.puml 

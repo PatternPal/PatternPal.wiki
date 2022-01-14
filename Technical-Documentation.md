@@ -2,11 +2,11 @@
 
 In a lot of IT/Software Engineering educations, students will follow a course all about Design Patterns and how they can be implemented.
 
-IDesign has been developed to ease students into learning about Design Patterns. When students try to implement a Design pattern IDesign will give feedback and help the student improve themselves.
+IDesign has been developed to ease students into learning about Design Patterns. For this purpose, the extension contains multiple modes. The Step-By-Step mode will guide the student through implementing a specific design pattern while giving feedback on their implementation. The detector mode will analyse a specific document or project and show a list of all design patterns that have been detected, including hints on how to improve their implementation of the pattern.
 
 In this document, technical specifications and design choices are described.
 
-The technical documentation has been divided in three chapters:
+The technical documentation has been divided into three chapters:
 
 - [Logging](./Technical-Documentation_Logging)
 - [Tools](./Technical-Documentation_Tools)

@@ -1,3 +1,5 @@
+TODO introduction recognizers
+
 * [Patterns](./Patterns)
     * [Adapter](./Patterns_Adapter)
     * [Bridge](./Patterns_Bridge)

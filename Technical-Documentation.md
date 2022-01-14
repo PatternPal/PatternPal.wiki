@@ -6,7 +6,7 @@ IDesign has been developed to ease students into learning about Design Patterns.
 
 In this document, technical specifications and design choices are described.
 
-The technical documentation has been divided in four chapters:
+The technical documentation has been divided in three chapters:
 
 - [Logging](./Technical-Documentation_Logging)
 - [Tools](./Technical-Documentation_Tools)

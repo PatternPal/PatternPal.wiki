@@ -13,8 +13,7 @@ The technical documentation has been divided into three chapters:
 - [Architecture](./Technical-Documentation_Architecture)
 
 # Domain
-
-The domain of the problems we fix is only written in C# code. To get a better view of the domain of solutions we provide a domain model.
+The extension can currently only analyse C# code. To get a better view of the domain, a domain model is provided below.
 
 ![domain]
 

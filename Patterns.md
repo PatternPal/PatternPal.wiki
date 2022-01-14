@@ -1,4 +1,4 @@
-TODO introduction recognizers
+TODO introduction recognizers, change name of chapter to _Pattern Recognizers_
 
 * [Patterns](./Patterns)
     * [Adapter](./Patterns_Adapter)

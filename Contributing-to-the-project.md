@@ -8,7 +8,7 @@ We use a few programming principles:
 - [SOLID](https://www.freecodecamp.org/news/solid-principles-explained-in-plain-english/): The code in this project should be easy to maintain and expand.
 - KISS: Keep It Short, Stupid. The code is easy to understand and uses no unnecessary complexities.
 
-The classnames, method names and documentation will be written in English so that international parties can easily use and participate in the development of the project. When writing documentation the [Microsoft Documentation Comments][3] standard must be used. Inline comments have no conventions.
+The class names, method names and documentation will be written in English so that international parties can easily use and participate in the development of the project. When writing documentation the [Microsoft Documentation Comments][3] standard must be used. Inline comments have no conventions.
 
 The code must conform to the [C# Coding Conventions][4].
 

@@ -35,16 +35,16 @@ We mainly use NUnit to test our code. When NUnit can't be used we describe test 
 # Definition of Done
 
 Before a new functionality can be added to the product it must satisfy these requirements:
-- Unit tests will be made when relevant and all tests succeed. The only exception is when a valid explanation is provided as to why the test fails.
+- Unit tests will be written for all back-end components. All of the tests must succeed. The only exception is when a valid explanation is provided as to why the test fails.
 - The code has comments (refer to # Code conventions)
-- The code is commited to the correct branch.
+- The code is committed to the correct branch.
 - The changelog is adjusted with changes that have been made.
 - A pull request has been made to development and it has been approved by two project members.
 - The pull request has been merged to development.
 - The Technical design has been updated if needed.
 - The code must meet the code conventions. (refer to # Code conventions).
 - The code must meet the acceptation criteria that have been assigned to the issue.
-- When functional testing is needed a test report has been made. The results will be registered in the test report.
+- When functional testing is needed, a test report will be written. The results will be registered in the test report.
 - An issue on ready-to-review will be reviewed by someone other than the assignee(s). The provided feedback will be revised and incorporated.
 
 [1]: https://www.sonarqube.org/

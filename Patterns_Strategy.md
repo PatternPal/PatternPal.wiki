@@ -16,6 +16,6 @@ The Strategy pattern broadcasts communication. A subject automatically broadcast
 
 **Context class:**
 
-1. Check if the class has a private field or property which has a strategy class as type
+1. Check if the class has a private field or property that has a strategy class as type
 
 [strategy]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/patterns/strategy.puml

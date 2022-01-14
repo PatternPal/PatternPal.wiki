@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * [Contribution](./Contribution)
+  * [Contributing to the project](./Contributing-to-the-project)
   * [Technical Documentation](./Technical-Documentation)
     * [Architecture](./Technical-Documentation_Architecture)
       * [C4 Model](./Technical-Documentation_Architecture_C4-Model)

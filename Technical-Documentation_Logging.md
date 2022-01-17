@@ -2,10 +2,12 @@ When this extension is used (if the option is turned on, it is turned off by def
 
 This is done for future research. Currently, only Build events (build, rebuild, clean, deploy solution/project) are being logged.
 
-# ERD
+# Database
 ![erd]
 
 [erd]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/erd.puml 
+
+To create the database, type "update-database" in the package manager console.
 
 # API endpoints
 

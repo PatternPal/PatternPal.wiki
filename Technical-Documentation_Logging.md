@@ -1,6 +1,6 @@
 When this extension is used (if the option is turned on, it is turned off by default) some data is logged. 
 
-This is done for future research. Currently only Build events (build, rebuild, clean, deploy solution/project) are being logged.
+This is done for future research. Currently, only Build events (build, rebuild, clean, deploy solution/project) are being logged.
 
 # ERD
 ![erd]

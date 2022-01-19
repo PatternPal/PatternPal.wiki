@@ -1,1 +1,12 @@
 # C4 Model
+To show the architecture of this project, we're using the C4 model. 
+
+## System Context Diagram
+This shows the context of our project. This means its users and systems it interacts with.
+
+## Container Diagram
+Here we zoom closer into the application. This shows the "containers" of the project, which are separately runnable units that execute code or store data.
+
+## Component Diagram
+
+## Code

@@ -150,11 +150,13 @@ private class AbstractCheck : IInstructionCheck
 ```
 
 ## 5. Adding the instruction to the pattern selection view.
-### 5.1. Locate the _InstructionSetsCreator.cs_ in the root of the PatternPal.StepByStep project and open it.
+### 5.1. Locate the _InstructionSetsCreator.cs_ 
+Locate the _InstructionSetsCreator.cs_ in the root of the PatternPal.StepByStep project and open it.
 
-### 5.2. Add a new line to the _InstructionSets_ variable so the instruction set you have just created is instantiated once the list is retrieved by the extension.
+### 5.2. Instantiate the _InstructionSet_
+Add a new line to the _InstructionSet_ variable so the instruction set you have just created is instantiated once the list is retrieved by the extension.
 
-The following code snippet shows the list while it contains only the strategy instruction set:
+The following code snippet shows the list while it contains only the _StrategyInstructionSet_:
 ```cs
 public static readonly List<IInstructionSet> InstructionSets = new List<IInstructionSet>
 {

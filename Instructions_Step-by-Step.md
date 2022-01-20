@@ -7,7 +7,7 @@ In these instructions, we will be using the strategy pattern as an example.
 ### 1.1. Creating a new .resx file
 In the PatternPal.StepByStep project, navigate to the Resources/Instructions folder. 
 In this folder, create a new .resx file for the pattern you want to add.
-For the strategy pattern, the filename would be called _StrategyInstructions.resx_
+For the strategy pattern, the filename would be _StrategyInstructions.resx_
 
 ### 1.2. Filling the Resources file with instructions
 The Resources file contains a _Name_ column and a _Value_ column.

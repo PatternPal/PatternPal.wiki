@@ -9,7 +9,7 @@ The system has been divided into multiple projects to split up responsibilities 
 To show the architecture of this project, we're using the C4 model. 
 
 ## System Context Diagram
-This shows the context of our project. This means its users and systems it interacts with.
+This shows the context of our project. This means its users and the systems it interacts with.
 
 ![systemcontext]
 

@@ -11,7 +11,9 @@ We use Roslyn (.NET Compiler Platform) to analyse C-Sharp code. This open source
 We use Entity Framework Core for the logging database. It allows performing CRUD operations without having to write SQL queries. https://entityframeworkcore.com/
 
 # Swagger
-todo
+
+We use Swagger for the Logging API. It makes it easy to try API requests without having to start a different program.
 
 # PlantUML
-todo
+
+We use PlantUML to create the diagrams in this document. It makes it easy to create diagrams without having to screenshot and replace them after changing them.

@@ -36,7 +36,7 @@ The console application and the extension do share one, the Recognizer Module.
 
 [extensioncomponent]:https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/extensioncomponent.puml
 
-
+The Clientside Logging Controller only sends requests to the Logging API if this setting has been turned on.
 
 ![loggingcomponent]
 

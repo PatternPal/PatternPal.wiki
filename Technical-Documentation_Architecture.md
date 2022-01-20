@@ -6,7 +6,7 @@ The system has been divided into multiple projects to split up responsibilities 
 [system]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/system.puml
 
 # C4 Model
-To show the architecture of this project, we're using the C4 model. 
+To illustrate the architecture of the project, we will use the C4 model. 
 
 ## Level 1: System Context Diagram
 This shows the context of our project. In other words, it shows its users and the systems it interacts with.
@@ -42,7 +42,7 @@ The Clientside Logging Controller only sends requests to the Logging API if this
 
 [loggingcomponent]:https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/loggingcomponent.puml
 
-The Repository Module is made using the Repository Pattern and the Unit Of Work Pattern, this ensures you're always using the same version of the database. We also use Entity Framework to easily read to, write to and update the database.
+The Repository Module is made using the Repository Pattern and the Unit Of Work Pattern, this ensures that the same version of the database is being used. We also use Entity Framework to easily read to, write to and update the database.
 
 ## Code
 Information about the code can be found in different parts of the documentation. 

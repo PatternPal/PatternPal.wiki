@@ -1,4 +1,4 @@
-During the implementation of the application, we've noticed the following issues that can be improved in the future.
+During the implementation of the application, we've noticed the following issues. We advise to improve these the future.
 
 ## Buttons that redirect to the Wikipedia page of the pattern
 In the selection view of the patterns detectors, a help button was displayed next to every pattern. This button should redirect the user to the Wikipedia page of the corresponding Design Pattern. The buttons are not working at the moment, which is why they are currently disabled in the file `PatternCheckbox.xaml` in the extension project.

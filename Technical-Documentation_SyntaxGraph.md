@@ -1,4 +1,4 @@
-For the design recognizers we have a specific syntax tree/graph that we use to be analysed. We generate this structure
+For the design recognizers we have a specific syntax tree/graph that we use. We generate this structure
 by first using Rosalyn [(see Tools)](./Technical-Documentation_Tools) for generating an
 [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
 
@@ -9,7 +9,7 @@ much information about for example a class.
 
 ![syntax_nodes]
 
-_NOTE: this diagram has been simplified from the actual code, in the code we have a lot of interface for small stuff
+_NOTE: this diagram has been simplified from the actual code, in the code we have a lot of interfaces for small stuff
 such as modifiers_
 
 In this diagram you can see we have three types of nodes.

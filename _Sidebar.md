@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Contributing to the project](./Contributing-to-the-project)
   * [Technical Documentation](./Technical-Documentation)
     * [Architecture](./Technical-Documentation_Architecture)
       * [C4 Model](./Technical-Documentation_Architecture_C4-Model)
@@ -14,7 +15,6 @@
       * [Strategy](./Technical-Documentation_Patterns_Strategy)
     * [SyntaxGraph](./Technical-Documentation_SyntaxGraph)
     * [Tools](./Technical-Documentation_Tools)
-  * [Contributing to the project](./Contributing-to-the-project)
   * [Instructions](./Instructions)
     * [Step by Step](./Instructions_Step-by-Step)
 

@@ -10,8 +10,9 @@
     ],
     "order": [
       "Home.md",
-      "Contribution.md",
-      "Technical-Documentation.md"
+      "Contributing-to-the-project.md",
+      "Technical-Documentation.md",
+      "Instructions.md"
     ]
   },
   "separator": "_",

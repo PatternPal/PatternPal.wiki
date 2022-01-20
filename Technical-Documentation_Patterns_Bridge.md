@@ -1,4 +1,9 @@
+# Bridge
+## Diagram
 ![bridge]
+
+## Requirements
+To recognize the Bridge pattern, the code has to meet the following requirements:
 
 **Abstraction:**
 * The Abstraction should be an abstract class or an interface

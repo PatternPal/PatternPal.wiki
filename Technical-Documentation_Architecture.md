@@ -16,7 +16,7 @@ This shows the context of our project. This means its users and the systems it i
 [systemcontext]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/systemcontext.puml
 
 PatternPal has been made specifically for students, which is why the person in the diagram is called "Student". It can also be used by other people, but students are the target audience.
-A student that uses our extension, uses Visual Studio for coding and our extension specifically for implementing design patterns and checking whether there are design patterns in code.
+A student that uses our extension, uses Visual Studio for coding and our extension specifically for implementing design patterns and checking whether there are design patterns in their code.
 
 ## Container Diagram
 Here we zoom closer into the application. This shows the "containers" of the project, which are separately runnable units that execute code or store data.

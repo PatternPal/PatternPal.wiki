@@ -7,7 +7,8 @@ In the selection view of the patterns detectors, a help button was displayed nex
 The extension was only compatible with Visual Studio 2019. After making the extension compatible with Visual Studio 2022, we've noticed that it was not compatible with Visual Studio 2019 anymore. There is an [issue](https://github.com/PatternPal/PatternPal/issues/93) created for this bug.
 
 ## Add knock-out criteria for all existing pattern recognizers
-There is a new feature developed that makes it possible to define knock-out criteria in the pattern recognisers. This way, Design Patterns will no more be detected in code implementations that do not meet all the knock-out criteria defined in a pattern recogniser. The knock-out criteria have only been added to the Bridge pattern. We advise to define the knock-out criteria in all other existing pattern recognisers.
+There is a new feature developed that makes it possible to define knock-out criteria in the pattern recognisers. This way, Design Patterns will no more be detected in code implementations that do not meet all the knock-out criteria defined in a pattern recogniser. The knock-out criteria have only been added to the Bridge pattern. We advise to define the knock-out criteria in all other existing pattern recognisers. Below is an example of how knock-out criteria can be defined.
+![knock-out criteria](https://ibb.co/f8HM8MH)
 
 ## Add descriptions to empty group checks
 We've noticed that some group checks in the recognisers do not contain any description. We advise to add description to the empty group checks to make the output of the corresponding requirements more readable.

@@ -17,7 +17,6 @@ Container_Boundary(extension, "Extension"){
 Rel(clientloggingcontroller, loggingapi, "Sends requests to")
 Rel(consoleapp, recognizermodule, "Uses")
 Rel(clientloggingcontroller, visualstudio, "Adds eventhandler to logged events from")
-Rel(repositorymodule, db, "Reads from, writes to and updates")
 Rel(viewmodels, recognizermodule, "Uses")
 Rel(viewmodels, stepbystepmodule, "Uses")
 Rel(viewmodels, visualstudio, "Adds views to")

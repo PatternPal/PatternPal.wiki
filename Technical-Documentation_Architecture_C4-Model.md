@@ -8,5 +8,6 @@ This shows the context of our project. This means its users and systems it inter
 Here we zoom closer into the application. This shows the "containers" of the project, which are separately runnable units that execute code or store data.
 
 ## Component Diagram
+Here we zoom into the containers, it shows the individual components of the containers.
 
 ## Code

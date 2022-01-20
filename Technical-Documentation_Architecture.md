@@ -32,17 +32,21 @@ The extension sends API requests containing logs (if this setting is turned on) 
 In the diagrams below, we zoom into the containers. The diagram shows the individual components of the containers. We will look at the logging container separately as they don't share any containers.
 The console application and the extension do share a container, the Recognizer Module.
 
+### Extension and ConsoleApp
 ![extensioncomponent]
 
 [extensioncomponent]:https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/extensioncomponent.puml
 
 The Clientside Logging Controller only sends requests to the Logging API if this setting has been turned on.
 
+###Logging API
+
 ![loggingcomponent]
 
 [loggingcomponent]:https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/loggingcomponent.puml
 
 The Repository Module is made using the Repository Pattern and the Unit Of Work Pattern, this ensures that the same version of the database is being used. We also use Entity Framework to easily read to, write to and update the database.
+More information about these patterns can be found [here](https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application).
 
 ## Code
 Information about the code can be found in different parts of the documentation. 

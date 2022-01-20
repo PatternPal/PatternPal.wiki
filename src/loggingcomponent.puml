@@ -7,7 +7,7 @@ Container(extension, "Extension", "C#", "Adds new functionality to Visual Studio
 
 Container_Boundary(loggingapi, "Logging API"){
     Component(apicontroller, "API controller", "C#", "Handles the API requests.")
-    Component(repositorymodule, "Repository Module", "C#, EF core", "Controles the database.")
+    Component(repositorymodule, "Repository Module", "C#, EF core", "Controls the database.")
 }
 
 

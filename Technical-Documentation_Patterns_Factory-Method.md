@@ -3,7 +3,7 @@
 ![factory_method]
 
 ## Requirements
-To recognize the Factory Method pattern it has to meet the following requirements:
+To recognize the Factory Method pattern, the code has to meet the following requirements:
 
 - The abstract creator class uses another class
 - The abstract creator is abstract

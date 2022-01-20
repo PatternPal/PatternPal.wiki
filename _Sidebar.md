@@ -2,7 +2,6 @@
   * [Contributing to the project](./Contributing-to-the-project)
   * [Technical Documentation](./Technical-Documentation)
     * [Architecture](./Technical-Documentation_Architecture)
-      * [C4 Model](./Technical-Documentation_Architecture_C4-Model)
     * [Logging](./Technical-Documentation_Logging)
     * [Patterns](./Technical-Documentation_Patterns)
       * [Adapter](./Technical-Documentation_Patterns_Adapter)

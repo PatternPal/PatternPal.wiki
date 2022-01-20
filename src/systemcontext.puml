@@ -1,0 +1,10 @@
+﻿@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+
+Person(student, "Student", "A student who uses Visual Studio for programming.")
+System(patternpal, "PatternPal", "A Visual Studio extension that recognizes design patterns and helps implement them.")
+System_Ext(visualstudio, "Visual Studio")
+Rel(student, patternpal, "Implements design patterns and checks for design patterns using", "")
+Rel(patternpal, visualstudio, "Adds functionality to", "")
+Rel(student, visualstudio, "Codes using", "")
+@enduml

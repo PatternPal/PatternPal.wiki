@@ -1,0 +1,19 @@
+﻿@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+
+Person(student, "Student", "A student who uses Visual Studio for programming.")
+System_Ext(visualstudio, "Visual Studio")
+
+System_Boundary(patternpal, "PatternPal") {
+    Container(loggingapi, "Logging API", "C#, ASP.NET Core 3.1 API", "Logs data for future research.")
+    Container(extension, "Extension", "C#", "Adds new functionality to Visual Studio.")
+    Container(consoleapp, "ConsoleApp", "C#", "")
+    ContainerDb(db, "Logging Database", "SQLite", "Holds logs")
+}
+Rel(extension, visualstudio, "Adds functionality to", "")
+Rel(extension, loggingapi, "Sends api requests to")
+Rel(loggingapi, db, "Reads from and writes to")
+Rel(student, extension, "Implements design patterns and checks for design patterns using", "")
+Rel(student, visualstudio, "Codes using", "")
+Rel(student, consoleapp, "Checks for design patterns using")
+@enduml

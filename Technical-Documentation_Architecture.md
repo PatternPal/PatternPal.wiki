@@ -16,7 +16,7 @@ This shows the context of our project. This means its users and the systems it i
 [systemcontext]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/systemcontext.puml
 
 PatternPal has been made specifically for students, which is why the person in the diagram is called "Student". It can also be used by other people, but students are the target audience.
-A student that uses our extension, uses Visual Studio for coding and our extension specifically for implementing design patterns and checking whether there are design patterns in code.
+A student that uses our extension, uses Visual Studio for coding and our extension specifically for implementing design patterns and checking whether there are design patterns in their code.
 
 ## Container Diagram
 Here we zoom closer into the application. This shows the "containers" of the project, which are separately runnable units that execute code or store data.
@@ -45,7 +45,12 @@ The Clientside Logging Controller only sends requests to the Logging API if this
 The Repository Module is made using the Repository Pattern and the Unit Of Work Pattern, this makes it so you're always using the same version of the database. We also use Entity Framework to easily read to, write to and update the database.
 
 ## Code
-Information about the code can be found in different parts of the documentation. All information about the patterns can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Patterns).
+Information about the code can be found in different parts of the documentation. 
+
+All information about the patterns can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Patterns).
+
 Information about the loggingAPI can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Logging).
-Information about SyntaxGraph can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_SyntaxGraph)
+
+Information about SyntaxGraph can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_SyntaxGraph).
+
 Information about implementing step by step instructions can be found [here](https://github.com/PatternPal/PatternPal/wiki/Instructions_Step-by-Step).

@@ -2,6 +2,8 @@
 To add a new pattern for users to implement using step-by-step instructions, please follow the following instructions.
 In these instructions, we will be using the strategy pattern as an example.
 
+todo: explanation state
+
 ## 1. Creating a new Resources file
 
 ### 1.1. Creating a new .resx file
@@ -24,58 +26,129 @@ In the IDesign.StepByStep project, navigate to the InstructionSets folder. In th
 
 ### 2.2. Implementing the correct interface
 Edit the class so it implements the _IInstructionSet_ interface.
-This will require the _Name_ and _Instructions_ properties to be present as well as the _SetInstructions()_ method.
+This will require the _Name_ and _Instructions_ properties to be present as well as the constructor.
 
-### 2.3. Adding a new _using_ line.
-Add a new _using_ line to your InstructionSet class that contains a reference to the names of all the patterns from the _DesignPatternNameResources.resx_ file, located in IDesign.Core.Resources
-
-```cs
-using static IDesign.Core.Resources.DesignPatternNameResources;
-```
-### 2.4. Adding the Name property
-Add a `public string Name` that uses the pattern name from the .resx file. For the strategy pattern, this would be:
+### 2.3. Adding the Name property
+Add a `public string Name` that uses the pattern name from the .resx file and add _Instruction_ to the end. For the strategy pattern, this would be:
 
 ```cs
-public string Name => Strategy;
+public string Name => StrategyInstruction;
 ```
 
-### 2.5. Adding the LinkedList<Instruction> property
-Add the LinkedList<Instruction> property like so:
+### 2.5. Adding the IEnumerable<IInstruction> property
+Add the IEnumerable<IInstruction> property like so:
 
 ```cs
-public LinkedList<Instruction> Instructions { get; set; }
+public IEnumerable<IInstruction> Instructions { get; }
 ```
 (Note: If you chose to implement the missing interface members after implementing the interface, this step is already complete)
 
-### 2.6. Adding the SetInstructions() method
-Add the SetInstructions() method. This method needs to have a unique implementation in every pattern, as it contains a direct reference to the Resources file created in step 1.
+### 2.6. Writing the constructor
+Add the constructor and initialize the Instructions property like so:
 
-For the strategy pattern, the implementation of this method is the following:
 ```cs
-Instructions = new LinkedList<Instruction>();
-var resourceSet = 
-    StrategyInstructions.ResourceManager.GetResourceSet(CultureInfo.CurrentUICulture, true, true)
-        .OfType<DictionaryEntry>()
-        .OrderBy(i => i.Key.ToString().Length)
-        .ThenBy(i => i.Key);
-foreach (DictionaryEntry entry in resourceSet)
-    Instructions.AddLast(new Instruction((string)entry.Value));
+var list = new List<IInstruction>();
+Instructions = list;
 ```
-Replace _StrategyInstructions_ with the name of the Resources file you created in step 1.
 
-### 2.7 Adding the constructor
-Create a constructor for the instruction set. Make this contructor call the SetInstructions() method.
+## 3. Adding an instruction
+### 3.1 SimpleInstruction
+A simple instruction consists of a title, description and a list of checks. You use a simple instruction when the file you need to check has already been added to the state. The initialization of a simple instruction looks like this:
+
 ```cs
-public StrategyInstructionSet()
+list.Add(
+    new SimpleInstruction(
+    "Strategy Abstract Perform",
+    StrategyInstructions._3,
+    new List<IInstructionCheck> { new CheckForPerformMethod(), new InterfaceCheck() }
+   )
+);
+```
+
+_Strategy Abstract Perform_ is the title of the instruction, ```StrategyInstructions._3``` is the descripton and also the third instruction from the _StrategyInstructions.resx_ file. The description is the instruction text that will be shown within the extension. After that you add the check(s) that will verify if the instruction has been done correctly. How to make a check will be shown later.
+
+### 3.2 ComplexInstruction
+A complex instruction is almost the same as a simple instruction. The only difference is that the user can add a file to the state with a dropdown. This means that you need to use a complex instruction when it's the first time you check a specific file. You can add a complex instruction like this:
+
+```cs
+list.Add(
+    new ComplexInstruction
+    (
+        "Strategy Abstract",
+        StrategyInstructions._1,
+        new List<IInstructionCheck> { new AbstractCheck() },
+        "strategy.abstract"
+     )
+);
+```
+The _strategy.abstract_ field is the key that is saved with the selected file in the state. 
+
+## 4. Making a check
+With every check you need to add a new class that implements the IInstructionCheck interface. In this example we'll show you how to check if a class is abstract.
+
+## 4.1 Adding the private class
+First, add a private class to your _InstructionSet_ (in this case the _StrategyInstructionSet_) and implement the interface.
+
+```cs
+private class AbstractCheck : IInstructionCheck
 {
-    SetInstructions();
+    public ICheckResult Correct(IInstructionState state)
+    {
+    }
 }
 ```
 
-## 3. Adding the instruction to the pattern selection view.
-### 3.1. Locate the _InstructionSetsCreator.cs_ in the root of the IDesign.StepByStep project and open it.
+### 4.2 Check if the file has been added to the state
+When writing a new check you need to always check if the file you want to access has been added to the state.
 
-### 3.2. Add a new line to the _InstructionSets_ variable so the instruction set you have just created is instantiated once the list is retrieved by the extension.
+```cs
+private class AbstractCheck : IInstructionCheck
+{
+    public ICheckResult Correct(IInstructionState state)
+    {
+        if (!state.ContainsKey("strategy.abstract")) return new CheckResult("", FeedbackType.Incorrect, null);
+    }
+}
+```
+Note: _strategy.abstract_ is the key that corresponds to the file you want to check within the state. 
+
+### 4.3 Get the file from the state
+Before you can analyse a file you need to first get that file from the state. 
+
+```cs
+private class AbstractCheck : IInstructionCheck
+{
+    public ICheckResult Correct(IInstructionState state)
+    {
+        if (!state.ContainsKey("strategy.abstract")) return new CheckResult("", FeedbackType.Incorrect, null);
+
+        var entity = state["strategy.abstract"];
+    }
+}
+```
+### 4.4 Add the check
+Every check uses an _EntityCheck_. In this check we want to verify if the _strategy.abstract_ file is an abstract class. We do this by using _Modifiers.Abstract_. After we've checked if the class has an abstract modifier we end the _EntityCheck_ with ```Check(entity)``` to ensure that the check will be executed.
+
+```cs
+private class AbstractCheck : IInstructionCheck
+{
+    public ICheckResult Correct(IInstructionState state)
+    {
+        if (!state.ContainsKey("strategy.abstract")) return new CheckResult("", FeedbackType.Incorrect, null);
+
+        var entity = state["strategy.abstract"];
+
+        return new EntityCheck()
+            .Modifiers(Modifiers.Abstract)
+            .Check(entity);
+    }
+}
+```
+
+## 5. Adding the instruction to the pattern selection view.
+### 5.1. Locate the _InstructionSetsCreator.cs_ in the root of the IDesign.StepByStep project and open it.
+
+### 5.2. Add a new line to the _InstructionSets_ variable so the instruction set you have just created is instantiated once the list is retrieved by the extension.
 
 The following code snippet shows the list while it contains only the strategy instruction set:
 ```cs

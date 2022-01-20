@@ -2,8 +2,6 @@
 To add a new pattern for users to implement using step-by-step instructions, please follow the following instructions.
 In these instructions, we will be using the strategy pattern as an example.
 
-todo: explanation state
-
 ## 1. Creating a new Resources file
 
 ### 1.1. Creating a new .resx file
@@ -52,7 +50,13 @@ Instructions = list;
 ```
 
 ## 3. Adding an instruction
-### 3.1 SimpleInstruction
+### 3.1 The _State_
+The _State_ is a property of type _IInstructionState_. This interface requires a dictionary with string as key and IEntity as value. That's why the _State_ is initialized as an _InstructionState_. The purpose of the _State_ is to save files that can be fetched by a specific key.
+```cs
+public IInstructionState State = new InstructionState();
+```
+
+### 3.2 SimpleInstruction
 A simple instruction consists of a title, description and a list of checks. You use a simple instruction when the file you need to check has already been added to the state. The initialization of a simple instruction looks like this:
 
 ```cs
@@ -67,7 +71,7 @@ list.Add(
 
 _Strategy Abstract Perform_ is the title of the instruction, ```StrategyInstructions._3``` is the descripton and also the third instruction from the _StrategyInstructions.resx_ file. The description is the instruction text that will be shown within the extension. After that you add the check(s) that will verify if the instruction has been done correctly. How to make a check will be shown later.
 
-### 3.2 ComplexInstruction
+### 3.3 ComplexInstruction
 A complex instruction is almost the same as a simple instruction. The only difference is that the user can add a file to the state with a dropdown. This means that you need to use a complex instruction when it's the first time you check a specific file. You can add a complex instruction like this:
 
 ```cs
@@ -81,7 +85,7 @@ list.Add(
      )
 );
 ```
-The _strategy.abstract_ field is the key that is saved with the selected file in the state. 
+The _strategy.abstract_ field is the key that is saved with the selected file in the _State_. 
 
 ## 4. Making a check
 With every check you need to add a new class that implements the IInstructionCheck interface. In this example we'll show you how to check if a class is abstract.
@@ -99,7 +103,7 @@ private class AbstractCheck : IInstructionCheck
 ```
 
 ### 4.2 Check if the file has been added to the state
-When writing a new check you need to always check if the file you want to access has been added to the state.
+When writing a new check you need to always check if the file you want to access has been added to the _State_.
 
 ```cs
 private class AbstractCheck : IInstructionCheck
@@ -110,7 +114,7 @@ private class AbstractCheck : IInstructionCheck
     }
 }
 ```
-Note: _strategy.abstract_ is the key that corresponds to the file you want to check within the state. 
+Note: _strategy.abstract_ is the key that corresponds to the file you want to check within the _State_. 
 
 ### 4.3 Get the file from the state
 Before you can analyse a file you need to first get that file from the state. 

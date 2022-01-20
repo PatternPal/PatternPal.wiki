@@ -1,4 +1,9 @@
+# Decorator
+## Diagram
 ![decorator]
+
+## Requirements
+To recognize the Decorator pattern, the code has to meet the following requirements:
 
 **Decorator node:**
 

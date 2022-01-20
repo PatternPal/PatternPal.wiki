@@ -5,7 +5,7 @@ by first using Roslyn [(see Tools)](./Technical-Documentation_Tools) for generat
 # Syntax Nodes
 
 With the AST we can generate our nodes. This is important because the nodes in the AST are very small and don't include
-much information about for example a class.
+much information about, for example, a class.
 
 ![syntax_nodes]
 
@@ -18,7 +18,7 @@ In this diagram you can see we have three types of nodes.
 * IEntity
 * IMember
 
-These will be used in the rest this chapter to specify all of its members.
+These will be used in the rest of this chapter to specify all of its members.
 
 # Syntax Tree
 

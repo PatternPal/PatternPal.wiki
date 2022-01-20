@@ -1,7 +1,7 @@
 # Recognizers
 
 A large part of this project consists of Design Pattern Detection. If you want to know more about how the code is
-converted into a syntax graph see [SyntaxTree](./Technical-Documentation_SyntaxGraph.md).
+converted into a syntax graph see [SyntaxTree](./Technical-Documentation_SyntaxGraph).
 
 Currently, the following patterns can be detected:
 

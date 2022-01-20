@@ -36,9 +36,14 @@ The console application and the extension do share one, the Recognizer Module.
 
 [extensioncomponent]:https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/extensioncomponent.puml
 
+
+
 ![loggingcomponent]
 
 [loggingcomponent]:https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/loggingcomponent.puml
+
+The Repository Module is made using the Repository Pattern and the Unit Of Work Pattern, this makes it so you're always using the same version of the database. We also use Entity Framework to easily read to, write to and update the database.
+
 ## Code
 Information about the code can be found in different parts of the documentation. All information about the patterns can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Patterns).
 Information about the loggingAPI can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Logging).

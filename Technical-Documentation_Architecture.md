@@ -29,7 +29,7 @@ A user can check for design patterns in two ways. They either use the extension 
 The extension sends API requests containing logs (if this setting is turned on) to the Logging API. The Logging API then adds it to the database.
 
 ## Level 3: Component Diagram
-In the diagram below, we zoom into the containers. The diagram shows the individual components of the containers. We will look at the logging container separately as they don't share any containers.
+In the diagrams below, we zoom into the containers. The diagram shows the individual components of the containers. We will look at the logging container separately as they don't share any containers.
 The console application and the extension do share a container, the Recognizer Module.
 
 ![extensioncomponent]

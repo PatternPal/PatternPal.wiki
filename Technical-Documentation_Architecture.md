@@ -45,7 +45,9 @@ The Clientside Logging Controller only sends requests to the Logging API if this
 The Repository Module is made using the Repository Pattern and the Unit Of Work Pattern, this makes it so you're always using the same version of the database. We also use Entity Framework to easily read to, write to and update the database.
 
 ## Code
-Information about the code can be found in different parts of the documentation. All information about the patterns can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Patterns).
+Information about the code can be found in different parts of the documentation. 
+
+All information about the patterns can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Patterns).
 
 Information about the loggingAPI can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Logging).
 

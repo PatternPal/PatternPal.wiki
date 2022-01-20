@@ -31,7 +31,7 @@ Those exist because a class could contain another class, and a namespace can con
 
 # Syntax Graph
 
-The last step we have is generating a graph from all entities.
+The last step is generating a graph from all entities.
 For this we look at a couple of types of relations.
 
  * Implements: An entity implements (or extends for interfaces) an interface.

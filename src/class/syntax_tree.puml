@@ -1,0 +1,25 @@
+@startuml
+skinparam groupInheritance 3
+
+interface IRoot {
+}
+
+interface IEntity {
+    Bases : List<TypeSyntax>
+    EntityType : Class/Interface
+    FullName : string
+    Modifiers : List<IModifier>
+}
+
+interface IMember {
+    Modifiers : List<IModifier>
+    MemberType : string
+}
+
+IRoot -> IRoot
+IRoot --> IEntity
+
+IEntity -> IEntity
+IEntity --> IMember
+
+@enduml

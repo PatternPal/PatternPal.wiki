@@ -34,4 +34,4 @@ Here we zoom into the containers, it shows the individual components of the cont
 
 [loggingcomponent]:https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/loggingcomponent.puml
 ## Code
-Information about the code can be found in different parts of the documentation. All information about the patterns can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Patterns)
+Information about the code can be found in different parts of the documentation. All information about the patterns can be found [here].(https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Patterns)

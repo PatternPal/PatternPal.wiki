@@ -1,0 +1,24 @@
+﻿@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+
+System_Ext(visualstudio, "Visual Studio")
+
+Container(consoleapp, "ConsoleApp", "C#", "Console Application for recognizing design patterns.")
+
+Container(loggingapi, "Logging API", "C#, ASP.NET Core 3.1 API", "Logs data for future research.")
+
+Container_Boundary(extension, "Extension"){
+    Component(recognizermodule, "Recognizer Module", "C#", "Recognizes design patterns.")
+    Component(stepbystepmodule, "Step By Step Module", "C#", "Gives step by step instructions on how to implement design patterns.")
+    Component(clientloggingcontroller, "Clientside Logging Controller", "C#", "Sends data to the API when a logged event happens.")
+    Component(viewmodels, "ViewModels", "C#, xaml", "Adds views for the extension to Visual Studio")
+}
+
+Rel(clientloggingcontroller, loggingapi, "Sends requests to")
+Rel(consoleapp, recognizermodule, "Uses")
+Rel(clientloggingcontroller, visualstudio, "Adds eventhandler to logged events from")
+Rel(repositorymodule, db, "Reads from, writes to and updates")
+Rel(viewmodels, recognizermodule, "Uses")
+Rel(viewmodels, stepbystepmodule, "Uses")
+Rel(viewmodels, visualstudio, "Adds views to")
+@enduml

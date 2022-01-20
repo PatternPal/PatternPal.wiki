@@ -1,0 +1,18 @@
+﻿@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
+
+ContainerDb(db, "Logging Database", "SQLite", "Holds logs.")
+
+Container(extension, "Extension", "C#", "Adds new functionality to Visual Studio.")
+
+Container_Boundary(loggingapi, "Logging API"){
+    Component(apicontroller, "API controller", "C#", "Handles the API requests.")
+    Component(repositorymodule, "Repository Module", "C#, EF core", "Controles the database.")
+}
+
+
+Rel(apicontroller, repositorymodule, "Sends data to and asks data from")
+Rel(extension, apicontroller, "Sends requests to")
+Rel(repositorymodule, db,"Reads to, writes to and updates tables of")
+
+@enduml

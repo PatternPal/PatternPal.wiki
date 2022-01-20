@@ -1,0 +1,91 @@
+@startuml
+
+skinparam groupInheritance 3
+
+interface INode {
+    Name : string
+    SyntaxNode : SyntaxNode
+    Root : IRoot
+}
+
+interface IEntity {
+    Bases : List<TypeSyntax>
+    EntityType : Class/Interface
+    FullName : string
+    Modifiers : List<IModifier>
+}
+
+package Entities {
+    interface IInterface {
+    }
+
+    interface IClass {
+    }
+
+    IEntity <|-- IInterface
+    IEntity <|-- IClass
+}
+
+interface IMember {
+    Modifiers : List<IModifier>
+    MemberType : string
+}
+
+package Members {
+    interface IField {
+        FieldType : TypeSyntax
+    }
+
+    interface IMethod {
+        Body : SyntaxNode
+        Parameters : List<TypeSyntax>
+        ReturnType : TypeSyntax
+    }
+
+    interface IProperty {
+        PropertyType : TypeSyntax
+
+        HasGetter() : bool
+        HasSetter() : bool
+        GetGetter() : IMethod
+        GetSetter() : IMethod
+
+        IsField() : bool
+        GetField() : IField
+    }
+
+    interface IConstructor {
+        ConstructorType : string
+        Body : SyntaxNode
+        Parameters : List<TypeSyntax>
+        Arguments : List<string>
+
+        AsMethod() : IMethod
+    }
+
+    IMember <|-- IField
+    IMember <|-- IMethod
+    IMember <|-- IProperty
+    IMember <|-- IConstructor
+}
+
+interface IRoot {
+}
+
+package Root {
+    interface INamespace {
+    }
+
+    interface IFile {
+        Source : string
+    }
+
+    IRoot <|-- INamespace
+    IRoot <|-- IFile
+}
+
+INode <|-- IEntity
+INode <|-- IMember
+INode <|-- IRoot
+
+@enduml

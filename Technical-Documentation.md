@@ -11,7 +11,7 @@ pattern.
 
 In this document, technical specifications and design choices are described.
 
-The technical documentation has been divided into three chapters:
+The technical documentation has been divided into five parts:
 
 - [Architecture](./Technical-Documentation_Architecture)
 - [Patterns](./Technical-Documentation_Patterns)

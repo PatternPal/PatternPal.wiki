@@ -8,7 +8,7 @@ The extension was only compatible with Visual Studio 2019. After making the exte
 
 ## Add knock-out criteria for all existing pattern recognizers
 There is a new feature developed that makes it possible to define knock-out criteria in the pattern recognisers. This way, Design Patterns will no more be detected in code implementations that do not meet all the knock-out criteria defined in a pattern recogniser. The knock-out criteria have only been added to the Bridge pattern. We advise to define the knock-out criteria in all other existing pattern recognisers. Below is an example of how knock-out criteria can be defined.
-![knock-out criteria](https://ibb.co/f8HM8MH)
+![knock-out criteria](https://i.ibb.co/M87n8n7/knockout-criteria.png)
 
 ## Add descriptions to empty group checks
 We've noticed that some group checks in the recognisers do not contain any description. We advise to add description to the empty group checks to make the output of the corresponding requirements more readable.

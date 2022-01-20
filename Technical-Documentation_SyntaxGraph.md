@@ -26,5 +26,21 @@ With these nodes we then generate a tree with the following structure:
 
 ![syntax_tree]
 
+Most notable in this structure is the self references of the IEntity and IRoot.
+Those exist because a class could contain another class, and a namespace can contain other namespaces.
+
+# Syntax Graph
+
+The last step we have is generating a graph from all entities.
+For this we look at a couple of types of relations.
+
+ * Implements: An entity implements (or extends for interfaces) an interface.
+ * Extends:    A class extends another class.
+ * Uses:       When there is a reference to another class in a method or other code.
+ * Creates:    When there is constructor called of another class
+
+![syntax_graph]
+
 [syntax_nodes]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/syntax_nodes.puml
 [syntax_tree]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/syntax_tree.puml
+[syntax_graph]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/class/syntax_graph.puml

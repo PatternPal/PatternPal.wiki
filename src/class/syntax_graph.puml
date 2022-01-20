@@ -1,0 +1,32 @@
+@startuml
+skinparam groupInheritance 3
+
+interface IEntity {
+    Bases : List<TypeSyntax>
+    EntityType : Class/Interface
+    FullName : string
+    Modifiers : List<IModifier>
+    Relations : List<IRelation>
+}
+
+interface IRelation {
+    Type : RelationType
+    Destination : IEntity
+}
+
+enum RelationType {
+    Implements
+    ImplementedBy
+    Extends
+    ExtendedBy
+    Uses
+    UsedBy
+    Creates
+    CreatedBy
+}
+
+IEntity -> IRelation
+IRelation -> IEntity
+IRelation --> RelationType
+
+@enduml

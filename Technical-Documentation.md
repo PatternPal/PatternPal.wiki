@@ -3,7 +3,7 @@
 In a lot of IT/Software Engineering educations, students will follow a course all about Design Patterns and how they can
 be implemented.
 
-IDesign has been developed to ease students into learning about Design Patterns. For this purpose, the extension
+PatternPal has been developed to ease students into learning about Design Patterns. For this purpose, the extension
 contains multiple modes. The Step-By-Step mode will guide the student through implementing a specific design pattern
 while giving feedback on their implementation. The detector mode will analyse a specific document or project and show a
 list of all design patterns that have been detected, including hints on how to improve their implementation of the

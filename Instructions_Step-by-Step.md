@@ -5,7 +5,7 @@ In these instructions, we will be using the strategy pattern as an example.
 ## 1. Creating a new Resources file
 
 ### 1.1. Creating a new .resx file
-In the IDesign.StepByStep project, navigate to the Resources/Instructions folder. 
+In the PatternPal.StepByStep project, navigate to the Resources/Instructions folder. 
 In this folder, create a new .resx file for the pattern you want to add.
 For the strategy pattern, the filename would be called _StrategyInstructions.resx_
 
@@ -20,17 +20,17 @@ In the _Value_ column, add the instruction text that should be shown in the exte
 ## 2. Creating a new instruction set
 
 ### 2.1. Creating a new InstructionSet class.
-In the IDesign.StepByStep project, navigate to the InstructionSets folder. In this folder, create a new class for the pattern you want to add. For the strategy pattern, the class name would be called _StrategyInstructionSet.cs_
+In the PatternPal.StepByStep project, navigate to the InstructionSets folder. In this folder, create a new class for the pattern you want to add. For the strategy pattern, the class name would be called _StrategyInstructionSet.cs_
 
 ### 2.2. Implementing the correct interface
 Edit the class so it implements the _IInstructionSet_ interface.
 This will require the _Name_ and _Instructions_ properties to be present as well as the _SetInstructions()_ method.
 
 ### 2.3. Adding a new _using_ line.
-Add a new _using_ line to your InstructionSet class that contains a reference to the names of all the patterns from the _DesignPatternNameResources.resx_ file, located in IDesign.Core.Resources
+Add a new _using_ line to your InstructionSet class that contains a reference to the names of all the patterns from the _DesignPatternNameResources.resx_ file, located in PatternPal.Core.Resources
 
 ```cs
-using static IDesign.Core.Resources.DesignPatternNameResources;
+using static PatternPal.Core.Resources.DesignPatternNameResources;
 ```
 ### 2.4. Adding the Name property
 Add a `public string Name` that uses the pattern name from the .resx file. For the strategy pattern, this would be:
@@ -73,7 +73,7 @@ public StrategyInstructionSet()
 ```
 
 ## 3. Adding the instruction to the pattern selection view.
-### 3.1. Locate the _InstructionSetsCreator.cs_ in the root of the IDesign.StepByStep project and open it.
+### 3.1. Locate the _InstructionSetsCreator.cs_ in the root of the PatternPal.StepByStep project and open it.
 
 ### 3.2. Add a new line to the _InstructionSets_ variable so the instruction set you have just created is instantiated once the list is retrieved by the extension.
 

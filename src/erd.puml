@@ -61,7 +61,7 @@ note right of ActionType
   - compile
   - run
   - run_test
-  - IDesign specific actions:
+  - PatternPal specific actions:
     - start
     - analyse
     - start_exercise

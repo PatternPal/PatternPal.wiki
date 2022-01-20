@@ -2,7 +2,7 @@
 skinparam groupInheritance 2
 skinparam nodesep 10
 
-interface IDesignPatternRecognizer {
+interface PatternPalPatternRecognizer {
     + Recognize(IEntityNode node) : IResult
 }
 
@@ -15,13 +15,13 @@ class AdapterPatternRecognizer
 class DecoratorPatternRecognizer
 class StatePatternRecognizer
 
-IDesignPatternRecognizer <|.. SingletonPatternRecognizer
-IDesignPatternRecognizer <|... FactoryMethodPatternRecognizer
-IDesignPatternRecognizer <|.... StrategyPatternRecognizer
-IDesignPatternRecognizer <|..... ObserverPatternRecognizer
-IDesignPatternRecognizer <|..... BridgePatternRecognizer
-IDesignPatternRecognizer <|.... AdapterPatternRecognizer
-IDesignPatternRecognizer <|... DecoratorPatternRecognizer
-IDesignPatternRecognizer <|.. StatePatternRecognizer
+PatternPalPatternRecognizer <|.. SingletonPatternRecognizer
+PatternPalPatternRecognizer <|... FactoryMethodPatternRecognizer
+PatternPalPatternRecognizer <|.... StrategyPatternRecognizer
+PatternPalPatternRecognizer <|..... ObserverPatternRecognizer
+PatternPalPatternRecognizer <|..... BridgePatternRecognizer
+PatternPalPatternRecognizer <|.... AdapterPatternRecognizer
+PatternPalPatternRecognizer <|... DecoratorPatternRecognizer
+PatternPalPatternRecognizer <|.. StatePatternRecognizer
 
 @enduml

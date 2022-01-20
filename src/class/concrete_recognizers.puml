@@ -6,24 +6,22 @@ interface IDesignPatternRecognizer {
     + Recognize(IEntityNode node) : IResult
 }
 
-class ConcreteRecognize
-
-IDesignPatternRecognizer <|.. ConcreteRecognize
-
 class SingletonPatternRecognizer
 class FactoryMethodPatternRecognizer
 class StrategyPatternRecognizer
 class ObserverPatternRecognizer
+class BridgePatternRecognizer
 class AdapterPatternRecognizer
 class DecoratorPatternRecognizer
 class StatePatternRecognizer
 
-ConcreteRecognize <|-- SingletonPatternRecognizer
-ConcreteRecognize <|--- FactoryMethodPatternRecognizer
-ConcreteRecognize <|---- StrategyPatternRecognizer
-ConcreteRecognize <|----- ObserverPatternRecognizer
-ConcreteRecognize <|---- AdapterPatternRecognizer
-ConcreteRecognize <|--- DecoratorPatternRecognizer
-ConcreteRecognize <|-- StatePatternRecognizer
+IDesignPatternRecognizer <|.. SingletonPatternRecognizer
+IDesignPatternRecognizer <|... FactoryMethodPatternRecognizer
+IDesignPatternRecognizer <|.... StrategyPatternRecognizer
+IDesignPatternRecognizer <|..... ObserverPatternRecognizer
+IDesignPatternRecognizer <|..... BridgePatternRecognizer
+IDesignPatternRecognizer <|.... AdapterPatternRecognizer
+IDesignPatternRecognizer <|... DecoratorPatternRecognizer
+IDesignPatternRecognizer <|.. StatePatternRecognizer
 
 @enduml

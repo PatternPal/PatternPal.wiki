@@ -1,39 +1,75 @@
 @startuml
-object Field {
-    name
-    type
-    modifiers
+
+package code {
+    object Project
+
+    object File {
+        name
+    }
+
+    object Namespace {
+        name
+    }
+
+    object Entity {
+        name
+        type : class / interface
+        modifiers
+    }
+
+    object Field {
+        name
+        type
+        modifiers
+    }
+
+    object Method {
+        name
+        returnType
+        modifiers
+        body
+    }
+
+    object Constructor {
+        arguments
+        modifiers
+        body
+    }
+
+    object Property {
+        name
+        modifiers
+        type
+    }
+
+    Project --> File
+
+    File --> Namespace
+    File --> Entity
+
+    Namespace --> Entity
+
+    Entity --> Field
+    Entity --> Method
+    Entity --> Constructor
+    Entity --> Property
 }
 
-object "Class/Interface" as Entity {
-    name
-    type
-    modifiers
+package recognizer {
+    object Recognizer
+
+    object "Design Pattern" as dp {
+        name
+    }
+
+    object Check {
+        predicate
+        score
+    }
+
+    Recognizer --> Check
+    Recognizer --> dp
+
+    Recognizer --> Entity : > Analyses
 }
-
-object Method {
-    name
-    type
-    modifiers
-    body
-}
-
-object Recognizer
-
-object "Design Pattern" as dp {
-    name
-}
-
-object Check {
-    predicate
-    score
-}
-
-Entity "1" *--> "0..*" Field
-Entity "1" *--> "0..*" Method
-Entity -- Entity
-
-Entity --> Recognizer : > Analysed by
-Recognizer "0..*" -- "1..*" Check
-Recognizer "1" -- "1" dp
 @enduml

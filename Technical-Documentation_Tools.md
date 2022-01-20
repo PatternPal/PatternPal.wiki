@@ -12,8 +12,8 @@ We use Entity Framework Core for the logging database. It allows performing CRUD
 
 # Swagger
 
-We use Swagger for the Logging API. It makes it easy to try API requests without having to start a different program.
+We use Swagger for the Logging API. It makes it easy to try API requests without having to start a different program. It also displays the existing API endpoints.
 
 # PlantUML
 
-We use PlantUML to create the diagrams in this document. It makes it easy to create diagrams without having to screenshot and replace them after changing them.
+We use PlantUML to create the diagrams in this document. It makes it easy to create and modify diagrams without having to screenshot and replace them after modifying them. [https://plantuml.com/](https://plantuml.com/)

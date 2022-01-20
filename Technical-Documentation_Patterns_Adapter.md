@@ -1,10 +1,14 @@
+# Adapter
 The adapter pattern can be implemented in two ways. They both get tested and feedback will be given for the method that scores the most points.
 
-# Object adapter
-
+## Object adapter
+### Diagram
 ![object_adapter]
 
-Adapter node:
+### Requirements
+To recognize the Object adapter, the code has to meet the following requirements:
+
+**Adapter node:**
 - Check if the node has at least one inheritance or implementation
 - Check if the node has at least one adaptee that meets the following requirements:
     - Is being used by the adapter
@@ -14,11 +18,14 @@ Adapter node:
             - The method doesn't return an instance of the adaptee
             - The method isn't implemented or overwritten
 
-# Class adapter
-
+## Class adapter
+### Diagram
 ![class_adapter]
 
-Adapter node:
+### Requirements
+To recognize the Class adapter, the code has to meet the following requirements:
+
+**Adapter node:**
 
 - Check if the node has at least two inheritances or implementations
 - Check if the node has at least one adaptee that meets the following the requirements:

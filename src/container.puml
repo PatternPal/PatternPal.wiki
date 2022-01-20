@@ -8,7 +8,7 @@ System_Boundary(patternpal, "PatternPal") {
     Container(loggingapi, "Logging API", "C#, ASP.NET Core 3.1 API", "Logs data for future research.")
     Container(extension, "Extension", "C#", "Adds new functionality to Visual Studio.")
     Container(consoleapp, "ConsoleApp", "C#", "Console Application for recognizing design patterns.")
-    ContainerDb(db, "Logging Database", "SQLite", "Holds logs.")
+    ContainerDb(db, "Logging Database", "SQLite", "Stores user actions and their actiontypes.")
 }
 Rel(extension, visualstudio, "Adds functionality to", "")
 Rel(extension, loggingapi, "Sends api requests to")

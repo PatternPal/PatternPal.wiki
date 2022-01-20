@@ -1,4 +1,4 @@
-During the implementation of the application, we've noticed multiple issues that can be improved in the future. This chapter contains a list of the possible improvements.
+During the implementation of the application, we've noticed the following issues that can be improved in the future.
 
 ## Buttons that redirect to the Wikipedia page of the pattern
 

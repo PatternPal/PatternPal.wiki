@@ -46,6 +46,9 @@ The Repository Module is made using the Repository Pattern and the Unit Of Work 
 
 ## Code
 Information about the code can be found in different parts of the documentation. All information about the patterns can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Patterns).
+
 Information about the loggingAPI can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_Logging).
-Information about SyntaxGraph can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_SyntaxGraph)
+
+Information about SyntaxGraph can be found [here](https://github.com/PatternPal/PatternPal/wiki/Technical-Documentation_SyntaxGraph).
+
 Information about implementing step by step instructions can be found [here](https://github.com/PatternPal/PatternPal/wiki/Instructions_Step-by-Step).

@@ -1,4 +1,9 @@
+# Singleton
+## Diagram
 ![singleton]
+
+## Requirements
+To recognize the Singleton pattern, the code has to meet the following requirements:
 
 - The Singleton class has a private constructor
 - The Singleton class has a method that meets the following requirements:

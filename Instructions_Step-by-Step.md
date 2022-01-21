@@ -85,7 +85,7 @@ list.Add(
      )
 );
 ```
-The _strategy.abstract_ is the fileId and the key that is saved with the selected file in the _State_. 
+The _strategy.abstract_ is the FileId and the key that is saved with the selected file in the _State_. 
 
 ## 4. Making a check
 With every check you need to add a new class that implements the IInstructionCheck interface. In this example we'll show you how to check if a class is abstract.

@@ -1,7 +1,7 @@
 ﻿@startuml
 !include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
 
-ContainerDb(db, "Logging Database", "SQLite", "Holds logs.")
+ContainerDb(db, "Logging Database", "SQLite", "Stores user actions, their actiontypes and the mode the user was coding in.")
 
 Container(extension, "Extension", "C#", "Adds new functionality to Visual Studio.")
 

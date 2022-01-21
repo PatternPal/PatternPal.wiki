@@ -1,6 +1,17 @@
 When this extension is used (if the option is turned on, it is turned off by default) some data is logged. 
 
-This is done for future research. Currently, only Build events (build, rebuild, clean, deploy solution/project) are being logged.
+This is done for future research. Currently, only Build events (build, rebuild, clean, deploy solution/project) are being logged. 
+The data which gets added to the database is an action, this contains:
+
+-The ID of the action
+
+-A session Guid (this currently will always be the same session, as no actions that start a session are logged yet)
+
+-The time during which the action happened
+
+-The specific action type (so currently build, rebuild, clean or deploy solution/project)
+
+-The mode which is being used (currently Default or StepByStep)
 
 # Database
 ![erd]

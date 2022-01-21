@@ -1,8 +1,7 @@
-# State
-## Diagram
+# Diagram
 ![state]
 
-## Requirements
+# Requirements
 To recognize the State pattern, the code has to meet the following requirements:
 
 **State node:**

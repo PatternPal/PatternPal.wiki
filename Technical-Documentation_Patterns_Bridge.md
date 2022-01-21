@@ -1,8 +1,7 @@
-# Bridge
-## Diagram
+# Diagram
 ![bridge]
 
-## Requirements
+# Requirements
 To recognize the Bridge pattern, the code has to meet the following requirements:
 
 **Abstraction:**

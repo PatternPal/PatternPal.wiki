@@ -1,9 +1,8 @@
-# Observer
 There are two ways to implement the observer pattern: with an interface or without. Because both implementations are valid we check for both implementations and use the implementation that scores the highest.
 
 The implementation of the observer is in both cases the same, therefore we use the same checks.
 
-## Observer checks
+# Observer checks
 
 **Observer node:**
 
@@ -11,7 +10,7 @@ The implementation of the observer is in both cases the same, therefore we use t
 - Check if the node is being used by other nodes
 - Check if the node is being implemented by other nodes
 
-### With subject interface
+## With subject interface
 
 ![observer_with_interface]
 
@@ -26,7 +25,7 @@ The implementation of the observer is in both cases the same, therefore we use t
 - Check if the node is a class
 - Check if the node has a list of Observer nodes
 
-### Without subject interface
+## Without subject interface
 
 ![observer_without_interface]
 

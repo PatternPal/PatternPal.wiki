@@ -1,9 +1,13 @@
-# Strategy
-The Strategy pattern broadcasts communication. A subject automatically broadcasts notifications to all of its observers. The subject doesn't know how many independent objects there are. Its only responsibility is to broadcast these notifications.
-## Diagram
+The Strategy pattern broadcasts communication. A subject automatically broadcasts notifications to all of its observers.
+The subject doesn't know how many independent objects there are. Its only responsibility is to broadcast these
+notifications.
+
+# Diagram
+
 ![strategy]
 
-## Requirements
+# Requirements
+
 To recognize the Strategy pattern, the code has to meet the following requirements:
 
 **Strategy class:**

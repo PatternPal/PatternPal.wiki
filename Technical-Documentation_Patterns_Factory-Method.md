@@ -1,8 +1,7 @@
-# Factory Method
-## Diagram
+# Diagram
 ![factory_method]
 
-## Requirements
+# Requirements
 To recognize the Factory Method pattern, the code has to meet the following requirements:
 
 - The abstract creator class uses another class

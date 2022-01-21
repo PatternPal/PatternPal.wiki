@@ -1,3 +1,5 @@
+# Project overview
+
 The system has been divided into multiple projects to split up responsibilities and to prevent potentional duplicate code. These projects are divided into front-end and back-end. These projects are further divided into other projects. The diagram below contains an explanation about how these projects are interconnected. 
 
 ![system]
@@ -39,7 +41,7 @@ The console application and the extension do share a container, the Recognizer M
 
 The Clientside Logging Controller only sends requests to the Logging API if this setting has been turned on.
 
-###Logging API
+### Logging API
 
 ![loggingcomponent]
 

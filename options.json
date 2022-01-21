@@ -12,7 +12,13 @@
       "Home.md",
       "Contributing-to-the-project.md",
       "Technical-Documentation.md",
-      "Instructions.md"
+      "Technical-Documentation_Architecture.md",
+      "Technical-Documentation_Logging.md",
+      "Technical-Documentation_Patterns.md",
+      "Technical-Documentation_SyntaxGraph.md",
+      "Technical-Documentation_Step-by-Step.md",
+      "Technical-Documentation_Handover-Documentation.md",
+      "Technical-Documentation_Tools.md"
     ]
   },
   "separator": "_",

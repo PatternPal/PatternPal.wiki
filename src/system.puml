@@ -15,14 +15,11 @@ package "Back-end" as backend {
   [PatternPal.Recognizers] as recognizer
   [PatternPal.StepByStep] as stepbystep
   [PatternPal.SyntaxTree] as syntax
+  [PatternPal.LoggingApi] as api
 
   core <.. stepbystep : <<use>>
   core ..> recognizer : <<use>>
   syntax <.u. recognizer : <<use>>
-}
-
-package "Logging" as logging {
-  [PatternPal.LoggingApi] as api
 }
 
 extension ..> core : <<use>>

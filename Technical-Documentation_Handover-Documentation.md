@@ -19,3 +19,9 @@ Before improving the output of the extension, it was possible to click on a resu
 
 ## Improve existing pattern recognizers
 A new system for implementing the pattern recognizers has been implemented. Only the Singleton recognizer has been improved and rewritten using the new system. We advise to implement all existing patterns using the new system to improve the readability and the logic of the code.
+
+## Adding other pattern recognizers
+We've focused on improving the existing pattern recognizers, but we also advise to add other pattern recognizers. For example, the composite pattern and the abstract factory method pattern.
+
+## Data logging
+We've implemented an API client that currently only sends the BuildEvent to the API. This could be expanded to also send other relevant data. Furthermore, we also advise to expand our existing research about saving user code.

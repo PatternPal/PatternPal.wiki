@@ -7,7 +7,7 @@ This is done for future research. Currently, only Build events (build, rebuild, 
 
 [erd]: https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/PatternPal/PatternPal/src/erd.puml 
 
-To create the database, type "update-database" in the package manager console (have default project as LoggingAPI).
+To create the database, type "update-database" in the package manager console (have default and starting project as LoggingAPI).
 
 # API endpoints
 

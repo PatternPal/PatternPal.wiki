@@ -12,7 +12,7 @@ A new feature has been developed that makes it possible to define knock-out crit
 ![knock-out criteria](https://i.ibb.co/M87n8n7/knockout-criteria.png)
 
 ## Add descriptions to empty group checks
-We've noticed that some group checks in the recognizers do not contain any description. We advise to add description to the empty group checks to make the output of the corresponding requirements more readable.
+We've noticed that some group checks in the recognizers do not contain any description. We advise to add a description to the empty group checks to make the output of the corresponding requirements more readable.
 
 ## Redirecting to a document after clicking on a result
 Before improving the output of the extension, it was possible to click on a result of a detected Design Pattern. Clicking twice on a result used to redirect to the corresponding class/file. The logic of this functionality can be found in `ExpanderResults.xaml.cs`. A click event should be added to the results to make this functionality work again.

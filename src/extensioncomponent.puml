@@ -8,10 +8,18 @@ Container(consoleapp, "ConsoleApp", "C#", "Console Application for recognizing d
 Container(loggingapi, "Logging API", "C#, ASP.NET Core 3.1 API", "Logs data for future research.")
 
 Container_Boundary(extension, "Extension"){
-    Component(recognizermodule, "Recognizer Module", "C#", "Recognizes design patterns.")
-    Component(stepbystepmodule, "Step By Step Module", "C#", "Gives step by step instructions on how to implement design patterns.")
     Component(clientloggingcontroller, "Clientside Logging Controller", "C#", "Sends data to the API when a logged event happens.")
     Component(viewmodels, "ViewModels", "C#, xaml", "Adds views for the extension to Visual Studio")
+}
+
+Container_Boundary(core, "Core"){
+    Component(recognizermodule, "Recognizer Module", "C#", "Recognizes design patterns.")
+    Component(stepbystepmodule, "Step By Step Module", "C#", "Gives step by step instructions on how to implement design patterns.")
+}
+
+Container_Boundary(core, "Core"){
+    Component(recognizermodule, "Recognizer Module", "C#", "Recognizes design patterns.")
+    Component(stepbystepmodule, "Step By Step Module", "C#", "Gives step by step instructions on how to implement design patterns.")
 }
 
 Rel(clientloggingcontroller, loggingapi, "Sends requests to")

@@ -4,10 +4,10 @@ During the implementation of the application, we've noticed the following issues
 In the selection view of the patterns detectors, a help button was displayed next to every pattern. This button should redirect the user to the Wikipedia page of the corresponding Design Pattern. The buttons are not working at the moment, which is why they are currently disabled in the file `PatternCheckbox.xaml` in the extension project.
 
 ## Extension compatibility with Visual Studio 2019
-The extension was only compatible with Visual Studio 2019. After making the extension compatible with Visual Studio 2022, we've noticed that it was not compatible with Visual Studio 2019 anymore. There is an [issue](https://github.com/PatternPal/PatternPal/issues/93) created for this bug.
+The extension was only compatible with Visual Studio 2019. After making the extension compatible with Visual Studio 2022, we've noticed that it was not compatible with Visual Studio 2019 any more. An [issue](https://github.com/PatternPal/PatternPal/issues/93) has been created for this bug.
 
 ## Add knock-out criteria for all existing pattern recognizers
-There is a new feature developed that makes it possible to define knock-out criteria in the pattern recognisers. This way, Design Patterns will no more be detected in code implementations that do not meet all the knock-out criteria defined in a pattern recogniser. The knock-out criteria have only been added to the Bridge pattern. We advise to define the knock-out criteria in all other existing pattern recognisers. Below is an example of how knock-out criteria can be defined.
+A new feature has been developed that makes it possible to define knock-out criteria in the pattern recognisers. This way, Design Patterns will no more be detected in code implementations that do not meet all the knock-out criteria defined in a pattern recogniser. The knock-out criteria have only been added to the Bridge pattern. We advise to define the knock-out criteria in all other existing pattern recognisers. Below is an example of how knock-out criteria can be defined.
 
 ![knock-out criteria](https://i.ibb.co/M87n8n7/knockout-criteria.png)
 

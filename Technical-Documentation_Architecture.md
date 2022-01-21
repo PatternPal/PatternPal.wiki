@@ -65,7 +65,7 @@ More information about these patterns can be
 found [here](https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application)
 .
 
-## Level 4: Code
+## Code
 
 Information about the code can be found in different parts of the documentation.
 

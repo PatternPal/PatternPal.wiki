@@ -1,5 +1,3 @@
 **⚠️ As of 03/2023: outdated.**
 
-Welcome to the PatternPal Wiki!
-
-For more information on some tools within the wiki see [README](./README)
+We are currently migrating our Wiki to [GitHub Pages](https://patternpal.github.io/PatternPal/index.html).

@@ -2,7 +2,6 @@
   * [Contributing to the project](./Contributing-to-the-project)
     * [Recognizers](./Technical-Documentation_Recognizers)
     * [Architecture](./Technical-Documentation_Architecture)
-    * [Patterns](./Technical-Documentation_Patterns)
     * [SyntaxGraph](./Technical-Documentation_SyntaxGraph)
     * [Step by Step](./Technical-Documentation_Step-by-Step)
     * [Handover Documentation](./Technical-Documentation_Handover-Documentation)

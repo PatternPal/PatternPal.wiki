@@ -5,7 +5,6 @@
   * [SyntaxGraph](./Technical-Documentation_SyntaxGraph)
   * [Step by Step](./Technical-Documentation_Step-by-Step)
   * [Handover Documentation](./Technical-Documentation_Handover-Documentation)
-  * [Tools](./Technical-Documentation_Tools)
   * [Extension](./Technical-Documentation-Extension)
 
 

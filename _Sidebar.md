@@ -3,7 +3,6 @@
   * [Technical Documentation](./Technical-Documentation)
     * [Recognizers](./Technical-Documentation_Recognizers)
     * [Architecture](./Technical-Documentation_Architecture)
-    * [Logging](./Technical-Documentation_Logging)
     * [Patterns](./Technical-Documentation_Patterns)
       * [Adapter](./Technical-Documentation_Patterns_Adapter)
       * [Bridge](./Technical-Documentation_Patterns_Bridge)

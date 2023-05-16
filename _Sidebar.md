@@ -1,6 +1,5 @@
   * [Home](./Home)
   * [Contributing to the project](./Contributing-to-the-project)
-  * [Technical Documentation](./Technical-Documentation)
     * [Recognizers](./Technical-Documentation_Recognizers)
     * [Architecture](./Technical-Documentation_Architecture)
     * [Patterns](./Technical-Documentation_Patterns)

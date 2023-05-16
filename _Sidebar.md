@@ -4,7 +4,6 @@
   * [Architecture](./Technical-Documentation_Architecture)
   * [SyntaxGraph](./Technical-Documentation_SyntaxGraph)
   * [Step by Step](./Technical-Documentation_Step-by-Step)
-  * [Handover Documentation](./Technical-Documentation_Handover-Documentation)
   * [Extension](./Technical-Documentation-Extension)
 
 

@@ -1,3 +1,5 @@
+**⚠️ As of 03/2023: outdated.**
+
 # Adding a new pattern to the Step by Step mode
 To add a new pattern for users to implement using step-by-step instructions, please follow the following instructions.
 In these instructions, we will be using the strategy pattern as an example.

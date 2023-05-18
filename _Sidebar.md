@@ -1,5 +1,4 @@
   * [Contributing to the project](./Contributing-to-the-project)
-  * [Recognizers](./Technical-Documentation_Recognizers)
   * [Architecture](./Technical-Documentation_Architecture)
   * [Extension](./Technical-Documentation-Extension)
 
